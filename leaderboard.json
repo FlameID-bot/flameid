@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T18:42:21.789Z",
-  "generatedAtBlock": 136280332,
-  "latestBlock": 136280332,
+  "generatedAt": "2026-11-28T18:52:11.606Z",
+  "generatedAtBlock": 136281659,
+  "latestBlock": 136281659,
   "stats": {
     "streakers": 166,
     "checkIns": 446,
@@ -156,32 +156,32 @@
     {
       "addr": "0xe55ced81314edf295594fecc1ed5f27d5d3b2eae",
       "handle": "guli520.ai",
-      "count": 0,
+      "count": 5,
       "invited": 5
+    },
+    {
+      "addr": "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
+      "handle": "dicboss.ai",
+      "count": 2,
+      "invited": 2
+    },
+    {
+      "addr": "0x91633ae907ee21070d00e7efe4e5ee770095b811",
+      "handle": "thanhtung93.ai",
+      "count": 1,
+      "invited": 1
+    },
+    {
+      "addr": "0x1f6f8765d874513c00c659d0d94b855a53617a8c",
+      "handle": "naoh.ai",
+      "count": 1,
+      "invited": 1
     },
     {
       "addr": "0x9c292230bfc461a6e1f1f683183db7e6c98af8c5",
       "handle": "cunong.ai",
       "count": 0,
       "invited": 4
-    },
-    {
-      "addr": "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
-      "handle": "dicboss.ai",
-      "count": 0,
-      "invited": 2
-    },
-    {
-      "addr": "0x91633ae907ee21070d00e7efe4e5ee770095b811",
-      "handle": "thanhtung93.ai",
-      "count": 0,
-      "invited": 1
-    },
-    {
-      "addr": "0x1f6f8765d874513c00c659d0d94b855a53617a8c",
-      "handle": "naoh.ai",
-      "count": 0,
-      "invited": 1
     },
     {
       "addr": "0x241fe223d86ee674d066b2cd9437abbcc737287b",
@@ -770,19 +770,19 @@
   ],
   "allReferrerAddrs": [
     "0xe55ced81314edf295594fecc1ed5f27d5d3b2eae",
-    "0x9c292230bfc461a6e1f1f683183db7e6c98af8c5",
     "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
     "0x91633ae907ee21070d00e7efe4e5ee770095b811",
     "0x1f6f8765d874513c00c659d0d94b855a53617a8c",
+    "0x9c292230bfc461a6e1f1f683183db7e6c98af8c5",
     "0x241fe223d86ee674d066b2cd9437abbcc737287b",
     "0xd075cd8a23961fd6817e484b5759430123077654",
     "0x53502c26d3844703b7216beb211d4e2cfd122541"
   ],
   "allReferrerCounts": [
-    0,
-    0,
-    0,
-    0,
+    5,
+    2,
+    1,
+    1,
     0,
     0,
     0,
