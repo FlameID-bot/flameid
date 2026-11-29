@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T09:02:17.037Z",
-  "generatedAtBlock": 136394962,
-  "latestBlock": 136394962,
+  "generatedAt": "2026-11-29T09:12:07.168Z",
+  "generatedAtBlock": 136396297,
+  "latestBlock": 136396297,
   "stats": {
     "streakers": 166,
-    "checkIns": 522,
+    "checkIns": 527,
     "badges": 126,
     "topStreak": 5
   },
@@ -204,6 +204,36 @@
   ],
   "recent": [
     {
+      "addr": "0xfce25b664db7f56d47e58c489e510b01db8f542f",
+      "handle": "tuna98.ai",
+      "streak": 5,
+      "date": "2026-11-29"
+    },
+    {
+      "addr": "0xf4ea26675e6ed4dd31562303fde9e966b3186713",
+      "handle": "tuan1006.ai",
+      "streak": 5,
+      "date": "2026-11-29"
+    },
+    {
+      "addr": "0x6fcbcf98c75fe0c4241ad7c8dbaf84e8ba7870d4",
+      "handle": "linhda.ai",
+      "streak": 5,
+      "date": "2026-11-29"
+    },
+    {
+      "addr": "0xb5ac22ea1f7d7420aa03b70dad3717cf9534d7a1",
+      "handle": "shinbaby.ai",
+      "streak": 5,
+      "date": "2026-11-29"
+    },
+    {
+      "addr": "0xfe90d44cff5674fcfda7bd18961786f7fe321b74",
+      "handle": "tuan98.ai",
+      "streak": 5,
+      "date": "2026-11-29"
+    },
+    {
       "addr": "0xccfaa6a7dbc37957c262bbf262765d2283d1c3b3",
       "handle": "7770.ai",
       "streak": 1,
@@ -232,36 +262,6 @@
       "handle": "vanheo1036.ai",
       "streak": 5,
       "date": "2026-11-29"
-    },
-    {
-      "addr": "0x49d937de3064889204bd56069bae5ae56376eb14",
-      "handle": "vanheo1057.ai",
-      "streak": 5,
-      "date": "2026-11-29"
-    },
-    {
-      "addr": "0xfc8b7ad43b7f407d659b72588f4fb197402cf9ce",
-      "handle": "tansi1000.ai",
-      "streak": 5,
-      "date": "2026-11-29"
-    },
-    {
-      "addr": "0x9a6ffc8007ce723ebf61e452788a2ba53e839c4f",
-      "handle": "vanheo1066.ai",
-      "streak": 5,
-      "date": "2026-11-29"
-    },
-    {
-      "addr": "0xfde31b640ab351a8d2db450abad82ac042f1ea34",
-      "handle": "shaffy.ai",
-      "streak": 5,
-      "date": "2026-11-29"
-    },
-    {
-      "addr": "0xe6c8c7998a2c2690fefa8795a92293b02cf033fa",
-      "handle": "zayy.ai",
-      "streak": 5,
-      "date": "2026-11-29"
     }
   ],
   "allStreakAddrs": [
@@ -288,8 +288,12 @@
     "0xdabcf25f381ccfd75539de9e0f5d99437fb6d69e",
     "0x31cd5af6eca2daefd119f659a21e85b506427edf",
     "0xf66cc2c9f3312f23bf2f4b5c2ab2146647bbe413",
+    "0xfe90d44cff5674fcfda7bd18961786f7fe321b74",
+    "0xb5ac22ea1f7d7420aa03b70dad3717cf9534d7a1",
     "0x964a938ea625cf8c3305c24dc680349b041b59e4",
+    "0x6fcbcf98c75fe0c4241ad7c8dbaf84e8ba7870d4",
     "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
+    "0xf4ea26675e6ed4dd31562303fde9e966b3186713",
     "0xfc8b7ad43b7f407d659b72588f4fb197402cf9ce",
     "0xecba8bf3f2f667c268d99255cab03fb472accaee",
     "0x2cace8ff352585c7888e2d6973bfd3503291a761",
@@ -322,16 +326,13 @@
     "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
+    "0xfce25b664db7f56d47e58c489e510b01db8f542f",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
     "0xc725c4a52032780ed7b751f37db2b72f0f30abc2",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xd3e2e8b3c25639d8e4c98725ee42f5441345568d",
     "0x70ce76b00ba4be36c4bcf4ea70513a12cdbd3a60",
     "0x14f395059726c3da2f3e4a1f969c6e61ae844731",
-    "0xfe90d44cff5674fcfda7bd18961786f7fe321b74",
-    "0xb5ac22ea1f7d7420aa03b70dad3717cf9534d7a1",
-    "0x6fcbcf98c75fe0c4241ad7c8dbaf84e8ba7870d4",
-    "0xf4ea26675e6ed4dd31562303fde9e966b3186713",
     "0xd601a839588d9761d663ee6dc478615a6c2e7589",
     "0xe55ced81314edf295594fecc1ed5f27d5d3b2eae",
     "0x798c87dc6f9ce1df9944a42c522013f22809397c",
@@ -342,7 +343,6 @@
     "0x6707b5c761571c9286c589d361ce259fd6ef9fa8",
     "0xfe345acf34ae419e39bb88e62cb91c904b24e0c1",
     "0x27e31baf7c9de6ee099e84dea18ae2bf12c3adfa",
-    "0xfce25b664db7f56d47e58c489e510b01db8f542f",
     "0xe563f043e9cb28136e0ad379a7a87f9a46da6209",
     "0xd010bdf93f9fd684c11f53dcedc95ea079624dc3",
     "0xe7d57f17e258ba7df64e49300c6676da057f9c61",
@@ -458,8 +458,12 @@
     "0xdabcf25f381ccfd75539de9e0f5d99437fb6d69e",
     "0x31cd5af6eca2daefd119f659a21e85b506427edf",
     "0xf66cc2c9f3312f23bf2f4b5c2ab2146647bbe413",
+    "0xfe90d44cff5674fcfda7bd18961786f7fe321b74",
+    "0xb5ac22ea1f7d7420aa03b70dad3717cf9534d7a1",
     "0x964a938ea625cf8c3305c24dc680349b041b59e4",
+    "0x6fcbcf98c75fe0c4241ad7c8dbaf84e8ba7870d4",
     "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
+    "0xf4ea26675e6ed4dd31562303fde9e966b3186713",
     "0xfc8b7ad43b7f407d659b72588f4fb197402cf9ce",
     "0xecba8bf3f2f667c268d99255cab03fb472accaee",
     "0x2cace8ff352585c7888e2d6973bfd3503291a761",
@@ -491,16 +495,13 @@
     "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
+    "0xfce25b664db7f56d47e58c489e510b01db8f542f",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
     "0xc725c4a52032780ed7b751f37db2b72f0f30abc2",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xd3e2e8b3c25639d8e4c98725ee42f5441345568d",
     "0x70ce76b00ba4be36c4bcf4ea70513a12cdbd3a60",
     "0x14f395059726c3da2f3e4a1f969c6e61ae844731",
-    "0xfe90d44cff5674fcfda7bd18961786f7fe321b74",
-    "0xb5ac22ea1f7d7420aa03b70dad3717cf9534d7a1",
-    "0x6fcbcf98c75fe0c4241ad7c8dbaf84e8ba7870d4",
-    "0xf4ea26675e6ed4dd31562303fde9e966b3186713",
     "0xd601a839588d9761d663ee6dc478615a6c2e7589",
     "0x798c87dc6f9ce1df9944a42c522013f22809397c",
     "0xc8e6a46c8779eacabc76e2abc2335e02f220d0cd",
@@ -510,7 +511,6 @@
     "0x6707b5c761571c9286c589d361ce259fd6ef9fa8",
     "0xfe345acf34ae419e39bb88e62cb91c904b24e0c1",
     "0x27e31baf7c9de6ee099e84dea18ae2bf12c3adfa",
-    "0xfce25b664db7f56d47e58c489e510b01db8f542f",
     "0xe563f043e9cb28136e0ad379a7a87f9a46da6209",
     "0xd010bdf93f9fd684c11f53dcedc95ea079624dc3",
     "0xe7d57f17e258ba7df64e49300c6676da057f9c61",
@@ -664,11 +664,11 @@
     14,
     14,
     14,
-    12,
-    12,
-    12,
-    12,
-    12,
+    14,
+    14,
+    14,
+    14,
+    14,
     12,
     12,
     12,
