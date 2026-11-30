@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T13:42:22.847Z",
-  "generatedAtBlock": 136624096,
-  "latestBlock": 136624096,
+  "generatedAt": "2026-11-30T13:52:22.374Z",
+  "generatedAtBlock": 136625429,
+  "latestBlock": 136625429,
   "stats": {
     "streakers": 169,
-    "checkIns": 608,
+    "checkIns": 609,
     "badges": 127,
     "topStreak": 6
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xd601a839588d9761d663ee6dc478615a6c2e7589",
+      "handle": "elonmusktrump.ai",
+      "streak": 6,
+      "date": "2026-11-30"
+    },
+    {
       "addr": "0x70ce76b00ba4be36c4bcf4ea70513a12cdbd3a60",
       "handle": "lanzking.ai",
       "streak": 6,
@@ -256,12 +262,6 @@
       "handle": "vanheo1036.ai",
       "streak": 6,
       "date": "2026-11-30"
-    },
-    {
-      "addr": "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
-      "handle": "jsraaa.ai",
-      "streak": 6,
-      "date": "2026-11-30"
     }
   ],
   "allStreakAddrs": [
@@ -289,6 +289,7 @@
     "0x6fcbcf98c75fe0c4241ad7c8dbaf84e8ba7870d4",
     "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
     "0xf4ea26675e6ed4dd31562303fde9e966b3186713",
+    "0xd601a839588d9761d663ee6dc478615a6c2e7589",
     "0xfc8b7ad43b7f407d659b72588f4fb197402cf9ce",
     "0xecba8bf3f2f667c268d99255cab03fb472accaee",
     "0x2cace8ff352585c7888e2d6973bfd3503291a761",
@@ -330,7 +331,6 @@
     "0xde1e87cc48151f324ee21a052688aba276595305",
     "0xda41b91a7604f5dd08c375929e8b2ff474c885a0",
     "0x71e78961248f6b6a15a7785e632ae13860b65299",
-    "0xd601a839588d9761d663ee6dc478615a6c2e7589",
     "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
     "0xc725c4a52032780ed7b751f37db2b72f0f30abc2",
     "0xe563f043e9cb28136e0ad379a7a87f9a46da6209",
@@ -462,6 +462,7 @@
     "0x6fcbcf98c75fe0c4241ad7c8dbaf84e8ba7870d4",
     "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
     "0xf4ea26675e6ed4dd31562303fde9e966b3186713",
+    "0xd601a839588d9761d663ee6dc478615a6c2e7589",
     "0xfc8b7ad43b7f407d659b72588f4fb197402cf9ce",
     "0xecba8bf3f2f667c268d99255cab03fb472accaee",
     "0x2cace8ff352585c7888e2d6973bfd3503291a761",
@@ -502,7 +503,6 @@
     "0xde1e87cc48151f324ee21a052688aba276595305",
     "0xda41b91a7604f5dd08c375929e8b2ff474c885a0",
     "0x71e78961248f6b6a15a7785e632ae13860b65299",
-    "0xd601a839588d9761d663ee6dc478615a6c2e7589",
     "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
     "0xc725c4a52032780ed7b751f37db2b72f0f30abc2",
     "0xe563f043e9cb28136e0ad379a7a87f9a46da6209",
@@ -668,7 +668,7 @@
     17,
     17,
     17,
-    15,
+    17,
     15,
     15,
     15,
