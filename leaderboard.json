@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T02:12:21.480Z",
-  "generatedAtBlock": 136724036,
-  "latestBlock": 136724036,
+  "generatedAt": "2026-12-01T02:22:15.715Z",
+  "generatedAtBlock": 136725370,
+  "latestBlock": 136725370,
   "stats": {
     "streakers": 171,
-    "checkIns": 667,
+    "checkIns": 669,
     "badges": 149,
     "topStreak": 7
   },
@@ -204,6 +204,18 @@
   ],
   "recent": [
     {
+      "addr": "0x7cfaa8d55fdc852713c4e5080500582083c4f8e1",
+      "handle": "walletweb3.ai",
+      "streak": 7,
+      "date": "2026-12-01"
+    },
+    {
+      "addr": "0x0b4b3b70a1b96721bd46f2b0bfe22ea556342217",
+      "handle": "jihad896.ai",
+      "streak": 3,
+      "date": "2026-12-01"
+    },
+    {
       "addr": "0x048ceb2060aad92249341d789e025564160157fb",
       "handle": "molking.ai",
       "streak": 7,
@@ -250,18 +262,6 @@
       "handle": "xiaozhang0113.ai",
       "streak": 7,
       "date": "2026-12-01"
-    },
-    {
-      "addr": "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
-      "handle": "tungzu89.ai",
-      "streak": 7,
-      "date": "2026-12-01"
-    },
-    {
-      "addr": "0x1f6f8765d874513c00c659d0d94b855a53617a8c",
-      "handle": "naoh.ai",
-      "streak": 7,
-      "date": "2026-12-01"
     }
   ],
   "allStreakAddrs": [
@@ -276,6 +276,7 @@
     "0x5560a51444674c4d38952ba5dc751b6e0a5da743",
     "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
     "0x5ed282d3b488fb54cb0204ace1627e7434e2ec20",
+    "0x7cfaa8d55fdc852713c4e5080500582083c4f8e1",
     "0x3b9dd9f2727fb3a2e939979cbfd3756372d7ec35",
     "0x1f6f8765d874513c00c659d0d94b855a53617a8c",
     "0xa04c072ea8333b108cfe0b877b731aa2ec54df90",
@@ -310,7 +311,6 @@
     "0xd3e2e8b3c25639d8e4c98725ee42f5441345568d",
     "0x70ce76b00ba4be36c4bcf4ea70513a12cdbd3a60",
     "0x4d50dd3e57d1f4adade559bd075bca0496aaa29b",
-    "0x7cfaa8d55fdc852713c4e5080500582083c4f8e1",
     "0xd601a839588d9761d663ee6dc478615a6c2e7589",
     "0xfc8b7ad43b7f407d659b72588f4fb197402cf9ce",
     "0xecba8bf3f2f667c268d99255cab03fb472accaee",
@@ -339,9 +339,9 @@
     "0x8e5282cba82988328f0c3febfe8f474a754bba6c",
     "0xa13a9efa0317cd89aa8de695aa923a01a9b35e0c",
     "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
+    "0x0b4b3b70a1b96721bd46f2b0bfe22ea556342217",
     "0xdaee9ef06d9f51254dddcd592ef53a3bf1836383",
     "0xccfaa6a7dbc37957c262bbf262765d2283d1c3b3",
-    "0x0b4b3b70a1b96721bd46f2b0bfe22ea556342217",
     "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
     "0x1397152492331b1179953ba14e09ba7533aaf312",
     "0x6707b5c761571c9286c589d361ce259fd6ef9fa8",
@@ -452,6 +452,7 @@
     "0x5560a51444674c4d38952ba5dc751b6e0a5da743",
     "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
     "0x5ed282d3b488fb54cb0204ace1627e7434e2ec20",
+    "0x7cfaa8d55fdc852713c4e5080500582083c4f8e1",
     "0x3b9dd9f2727fb3a2e939979cbfd3756372d7ec35",
     "0xa04c072ea8333b108cfe0b877b731aa2ec54df90",
     "0xdabcf25f381ccfd75539de9e0f5d99437fb6d69e",
@@ -485,7 +486,6 @@
     "0xd3e2e8b3c25639d8e4c98725ee42f5441345568d",
     "0x70ce76b00ba4be36c4bcf4ea70513a12cdbd3a60",
     "0x4d50dd3e57d1f4adade559bd075bca0496aaa29b",
-    "0x7cfaa8d55fdc852713c4e5080500582083c4f8e1",
     "0xd601a839588d9761d663ee6dc478615a6c2e7589",
     "0xfc8b7ad43b7f407d659b72588f4fb197402cf9ce",
     "0xecba8bf3f2f667c268d99255cab03fb472accaee",
@@ -515,6 +515,7 @@
     "0x1ef88cec43ce7b8528275f03944b84964ef893b7",
     "0xa13a9efa0317cd89aa8de695aa923a01a9b35e0c",
     "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
+    "0x0b4b3b70a1b96721bd46f2b0bfe22ea556342217",
     "0xdaee9ef06d9f51254dddcd592ef53a3bf1836383",
     "0x14f395059726c3da2f3e4a1f969c6e61ae844731",
     "0x798c87dc6f9ce1df9944a42c522013f22809397c",
@@ -524,7 +525,6 @@
     "0xfe345acf34ae419e39bb88e62cb91c904b24e0c1",
     "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
     "0xccfaa6a7dbc37957c262bbf262765d2283d1c3b3",
-    "0x0b4b3b70a1b96721bd46f2b0bfe22ea556342217",
     "0x1397152492331b1179953ba14e09ba7533aaf312",
     "0x6707b5c761571c9286c589d361ce259fd6ef9fa8",
     "0x27e31baf7c9de6ee099e84dea18ae2bf12c3adfa",
@@ -657,7 +657,7 @@
     20,
     20,
     20,
-    18,
+    20,
     18,
     18,
     18,
@@ -689,13 +689,13 @@
     15,
     15,
     15,
+    15,
     14,
     14,
     14,
     14,
     14,
     14,
-    13,
     13,
     13,
     12,
