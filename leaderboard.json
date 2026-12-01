@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T06:22:43.953Z",
-  "generatedAtBlock": 136757359,
-  "latestBlock": 136757359,
+  "generatedAt": "2026-12-01T06:32:15.792Z",
+  "generatedAtBlock": 136758697,
+  "latestBlock": 136758697,
   "stats": {
-    "streakers": 171,
-    "checkIns": 678,
-    "badges": 152,
+    "streakers": 172,
+    "checkIns": 679,
+    "badges": 153,
     "topStreak": 7
   },
   "streakTop10": [
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xb3e57b9aaa6644f8a85c87739b75375ea0bc0f3f",
+      "handle": "sayed101.ai",
+      "streak": 1,
+      "date": "2026-12-01"
+    },
+    {
       "addr": "0xda41b91a7604f5dd08c375929e8b2ff474c885a0",
       "handle": "ihtt.ai",
       "streak": 1,
@@ -254,12 +260,6 @@
     {
       "addr": "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
       "handle": "feizi335.ai",
-      "streak": 7,
-      "date": "2026-12-01"
-    },
-    {
-      "addr": "0x7cfaa8d55fdc852713c4e5080500582083c4f8e1",
-      "handle": "walletweb3.ai",
       "streak": 7,
       "date": "2026-12-01"
     }
@@ -352,6 +352,7 @@
     "0x252c16290e9693a5885667c6181657ee8d344ef9",
     "0x73bc010c18a7b555cf54f5072b7f5137d30cbc4b",
     "0x82c66cfbe09add3948eea9593b6712699f5e3897",
+    "0xb3e57b9aaa6644f8a85c87739b75375ea0bc0f3f",
     "0x098f7733742a7845598e6e4a0a7a4d816cff7365",
     "0xde1e87cc48151f324ee21a052688aba276595305",
     "0x71e78961248f6b6a15a7785e632ae13860b65299",
@@ -608,7 +609,8 @@
     "0xab29344de87afd9b07c73b6f6b4c0b01876a2702",
     "0x252c16290e9693a5885667c6181657ee8d344ef9",
     "0x73bc010c18a7b555cf54f5072b7f5137d30cbc4b",
-    "0x82c66cfbe09add3948eea9593b6712699f5e3897"
+    "0x82c66cfbe09add3948eea9593b6712699f5e3897",
+    "0xb3e57b9aaa6644f8a85c87739b75375ea0bc0f3f"
   ],
   "allSeasonScores": [
     24,
@@ -781,6 +783,7 @@
     3,
     3,
     3,
+    2,
     2
   ],
   "allReferrerAddrs": [
