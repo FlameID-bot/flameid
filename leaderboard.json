@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T01:32:18.881Z",
-  "generatedAtBlock": 136718705,
-  "latestBlock": 136718705,
+  "generatedAt": "2026-12-01T01:42:40.026Z",
+  "generatedAtBlock": 136720045,
+  "latestBlock": 136720045,
   "stats": {
     "streakers": 171,
     "checkIns": 663,
-    "badges": 144,
+    "badges": 145,
     "topStreak": 7
   },
   "streakTop10": [
