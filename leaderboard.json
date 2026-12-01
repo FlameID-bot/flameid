@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T01:42:40.026Z",
-  "generatedAtBlock": 136720045,
-  "latestBlock": 136720045,
+  "generatedAt": "2026-12-01T01:52:10.673Z",
+  "generatedAtBlock": 136721373,
+  "latestBlock": 136721373,
   "stats": {
     "streakers": 171,
-    "checkIns": 663,
+    "checkIns": 664,
     "badges": 145,
     "topStreak": 7
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
+      "handle": "niansxx.ai",
+      "streak": 7,
+      "date": "2026-12-01"
+    },
+    {
       "addr": "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
       "handle": "maineou.ai",
       "streak": 1,
@@ -256,12 +262,6 @@
       "handle": "coincapital.ai",
       "streak": 3,
       "date": "2026-12-01"
-    },
-    {
-      "addr": "0x82c66cfbe09add3948eea9593b6712699f5e3897",
-      "handle": "queencrypto.ai",
-      "streak": 1,
-      "date": "2026-12-01"
     }
   ],
   "allStreakAddrs": [
@@ -290,6 +290,7 @@
     "0xf4ea26675e6ed4dd31562303fde9e966b3186713",
     "0xab2f7dc213526cec86ea5612b8f847b2880d9996",
     "0xfe993ca6be8c34a57e73271083f1fef20b90d287",
+    "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
     "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
     "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
     "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
@@ -317,7 +318,6 @@
     "0x49d937de3064889204bd56069bae5ae56376eb14",
     "0xca98ba15a720262d294bda791ab14e7ef5ac9f9b",
     "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
-    "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
     "0x048ceb2060aad92249341d789e025564160157fb",
     "0x3f957083443a4e0c998bb4b2ecb7058409dd74a8",
     "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
@@ -465,6 +465,7 @@
     "0xf4ea26675e6ed4dd31562303fde9e966b3186713",
     "0xab2f7dc213526cec86ea5612b8f847b2880d9996",
     "0xfe993ca6be8c34a57e73271083f1fef20b90d287",
+    "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
     "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
     "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
     "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
@@ -492,7 +493,6 @@
     "0x49d937de3064889204bd56069bae5ae56376eb14",
     "0xca98ba15a720262d294bda791ab14e7ef5ac9f9b",
     "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
-    "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
     "0x048ceb2060aad92249341d789e025564160157fb",
     "0x3f957083443a4e0c998bb4b2ecb7058409dd74a8",
     "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
@@ -654,7 +654,7 @@
     20,
     20,
     20,
-    18,
+    20,
     18,
     18,
     18,
