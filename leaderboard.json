@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T17:02:29.061Z",
-  "generatedAtBlock": 136842646,
-  "latestBlock": 136842646,
+  "generatedAt": "2026-12-01T17:12:12.886Z",
+  "generatedAtBlock": 136843975,
+  "latestBlock": 136843975,
   "stats": {
-    "streakers": 172,
-    "checkIns": 692,
-    "badges": 159,
+    "streakers": 173,
+    "checkIns": 693,
+    "badges": 160,
     "topStreak": 7
   },
   "streakTop10": [
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xe3f1e3a27561fd3ad6c0036ce0a41ac7932316b7",
+      "handle": "tthan91.ai",
+      "streak": 1,
+      "date": "2026-12-01"
+    },
+    {
       "addr": "0xe7d57f17e258ba7df64e49300c6676da057f9c61",
       "handle": "yan520.ai",
       "streak": 6,
@@ -255,12 +261,6 @@
       "addr": "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
       "handle": "babies.ai",
       "streak": 5,
-      "date": "2026-12-01"
-    },
-    {
-      "addr": "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
-      "handle": "jsraaa.ai",
-      "streak": 7,
       "date": "2026-12-01"
     }
   ],
@@ -353,6 +353,7 @@
     "0x73bc010c18a7b555cf54f5072b7f5137d30cbc4b",
     "0x82c66cfbe09add3948eea9593b6712699f5e3897",
     "0xb3e57b9aaa6644f8a85c87739b75375ea0bc0f3f",
+    "0xe3f1e3a27561fd3ad6c0036ce0a41ac7932316b7",
     "0x098f7733742a7845598e6e4a0a7a4d816cff7365",
     "0xde1e87cc48151f324ee21a052688aba276595305",
     "0x71e78961248f6b6a15a7785e632ae13860b65299",
@@ -610,7 +611,8 @@
     "0x252c16290e9693a5885667c6181657ee8d344ef9",
     "0x73bc010c18a7b555cf54f5072b7f5137d30cbc4b",
     "0x82c66cfbe09add3948eea9593b6712699f5e3897",
-    "0xb3e57b9aaa6644f8a85c87739b75375ea0bc0f3f"
+    "0xb3e57b9aaa6644f8a85c87739b75375ea0bc0f3f",
+    "0xe3f1e3a27561fd3ad6c0036ce0a41ac7932316b7"
   ],
   "allSeasonScores": [
     24,
@@ -783,6 +785,7 @@
     3,
     3,
     3,
+    2,
     2,
     2
   ],
