@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T04:22:21.716Z",
-  "generatedAtBlock": 136933269,
-  "latestBlock": 136933269,
+  "generatedAt": "2026-12-02T04:32:11.291Z",
+  "generatedAtBlock": 136934606,
+  "latestBlock": 136934606,
   "stats": {
     "streakers": 174,
-    "checkIns": 756,
+    "checkIns": 757,
     "badges": 176,
     "topStreak": 8
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
+      "handle": "jsraaa.ai",
+      "streak": 8,
+      "date": "2026-12-02"
+    },
+    {
       "addr": "0xd3e2e8b3c25639d8e4c98725ee42f5441345568d",
       "handle": "abusayem.ai",
       "streak": 8,
@@ -256,12 +262,6 @@
       "handle": "molking.ai",
       "streak": 8,
       "date": "2026-12-02"
-    },
-    {
-      "addr": "0xa13a9efa0317cd89aa8de695aa923a01a9b35e0c",
-      "handle": "coincapital.ai",
-      "streak": 4,
-      "date": "2026-12-02"
     }
   ],
   "allStreakAddrs": [
@@ -288,6 +288,7 @@
     "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
     "0xf4ea26675e6ed4dd31562303fde9e966b3186713",
     "0xab2f7dc213526cec86ea5612b8f847b2880d9996",
+    "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0xfe993ca6be8c34a57e73271083f1fef20b90d287",
     "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
     "0x048ceb2060aad92249341d789e025564160157fb",
@@ -320,7 +321,6 @@
     "0x9a6ffc8007ce723ebf61e452788a2ba53e839c4f",
     "0x49d937de3064889204bd56069bae5ae56376eb14",
     "0xca98ba15a720262d294bda791ab14e7ef5ac9f9b",
-    "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0xa0558776a5c971ccc8c229f267e526e9ba6509bf",
     "0xe6c8c7998a2c2690fefa8795a92293b02cf033fa",
     "0xfde31b640ab351a8d2db450abad82ac042f1ea34",
@@ -465,6 +465,7 @@
     "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
     "0xf4ea26675e6ed4dd31562303fde9e966b3186713",
     "0xab2f7dc213526cec86ea5612b8f847b2880d9996",
+    "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0xfe993ca6be8c34a57e73271083f1fef20b90d287",
     "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
     "0x048ceb2060aad92249341d789e025564160157fb",
@@ -497,7 +498,6 @@
     "0x9a6ffc8007ce723ebf61e452788a2ba53e839c4f",
     "0x49d937de3064889204bd56069bae5ae56376eb14",
     "0xca98ba15a720262d294bda791ab14e7ef5ac9f9b",
-    "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0xa0558776a5c971ccc8c229f267e526e9ba6509bf",
     "0xe6c8c7998a2c2690fefa8795a92293b02cf033fa",
     "0xfde31b640ab351a8d2db450abad82ac042f1ea34",
@@ -663,7 +663,7 @@
     23,
     23,
     23,
-    21,
+    23,
     21,
     21,
     21,
