@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T01:22:12.989Z",
-  "generatedAtBlock": 137101133,
-  "latestBlock": 137101133,
+  "generatedAt": "2026-12-03T01:32:25.240Z",
+  "generatedAtBlock": 137102501,
+  "latestBlock": 137102501,
   "stats": {
     "streakers": 175,
-    "checkIns": 802,
+    "checkIns": 803,
     "badges": 178,
     "topStreak": 9
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
+      "handle": "maineou.ai",
+      "streak": 3,
+      "date": "2026-12-03"
+    },
+    {
       "addr": "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
       "handle": "icapt.ai",
       "streak": 9,
@@ -255,12 +261,6 @@
       "addr": "0xe7d57f17e258ba7df64e49300c6676da057f9c61",
       "handle": "yan520.ai",
       "streak": 8,
-      "date": "2026-12-03"
-    },
-    {
-      "addr": "0x73bc010c18a7b555cf54f5072b7f5137d30cbc4b",
-      "handle": "news99.ai",
-      "streak": 2,
       "date": "2026-12-03"
     }
   ],
@@ -327,9 +327,9 @@
     "0x7c675d8fe92f36e521093f8c3d9525f245f7466a",
     "0x1ef88cec43ce7b8528275f03944b84964ef893b7",
     "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
+    "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
     "0x27e31baf7c9de6ee099e84dea18ae2bf12c3adfa",
     "0x83b3fb516295ef382ea5016221fbb22985ed3e6b",
-    "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
     "0x73bc010c18a7b555cf54f5072b7f5137d30cbc4b",
     "0x82c66cfbe09add3948eea9593b6712699f5e3897",
     "0xd0ec757102d9d2c6845e57e9172b1789f90eed9a",
@@ -514,13 +514,13 @@
     "0x4f10ebf3f3d3c48f39dd7c6e0f919552acf0464c",
     "0xc725c4a52032780ed7b751f37db2b72f0f30abc2",
     "0x7c675d8fe92f36e521093f8c3d9525f245f7466a",
+    "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
     "0x1ef88cec43ce7b8528275f03944b84964ef893b7",
     "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
     "0x8e5282cba82988328f0c3febfe8f474a754bba6c",
     "0x098f7733742a7845598e6e4a0a7a4d816cff7365",
     "0x71e78961248f6b6a15a7785e632ae13860b65299",
     "0x27e31baf7c9de6ee099e84dea18ae2bf12c3adfa",
-    "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
     "0x0b4b3b70a1b96721bd46f2b0bfe22ea556342217",
     "0xdaee9ef06d9f51254dddcd592ef53a3bf1836383",
     "0x14f395059726c3da2f3e4a1f969c6e61ae844731",
@@ -693,11 +693,11 @@
     20,
     19,
     19,
+    19,
     18,
     18,
     18,
     18,
-    17,
     17,
     17,
     16,
