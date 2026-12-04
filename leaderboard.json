@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T01:02:16.508Z",
+  "generatedAt": "2026-12-04T01:12:55.454Z",
   "generatedAtBlock": 137289567,
-  "latestBlock": 137289567,
+  "latestBlock": 137290902,
   "stats": {
     "streakers": 175,
-    "checkIns": 858,
+    "checkIns": 859,
     "badges": 178,
     "topStreak": 10
   },
@@ -468,6 +468,7 @@
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
     "0xd3e2e8b3c25639d8e4c98725ee42f5441345568d",
+    "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xe0ef50928e36b5538b705b0860e8e45705971a07",
     "0x3b9dd9f2727fb3a2e939979cbfd3756372d7ec35",
     "0xa04c072ea8333b108cfe0b877b731aa2ec54df90",
@@ -488,7 +489,6 @@
     "0xed8b69a2653160c92b3faeaf772e601800660d7d",
     "0x74f2f1aacce90a56033de104caac15d576433d2d",
     "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
-    "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xfce25b664db7f56d47e58c489e510b01db8f542f",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0x1f6f8765d874513c00c659d0d94b855a53617a8c",
@@ -645,7 +645,7 @@
     29,
     29,
     29,
-    27,
+    29,
     27,
     27,
     27,
