@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T09:32:15.848Z",
-  "generatedAtBlock": 137355573,
-  "latestBlock": 137355573,
+  "generatedAt": "2026-12-04T09:42:10.637Z",
+  "generatedAtBlock": 137356916,
+  "latestBlock": 137356916,
   "stats": {
     "streakers": 175,
-    "checkIns": 878,
+    "checkIns": 879,
     "badges": 180,
     "topStreak": 10
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x27e31baf7c9de6ee099e84dea18ae2bf12c3adfa",
+      "handle": "memebook.ai",
+      "streak": 4,
+      "date": "2026-12-04"
+    },
+    {
       "addr": "0xfde31b640ab351a8d2db450abad82ac042f1ea34",
       "handle": "shaffy.ai",
       "streak": 10,
@@ -254,12 +260,6 @@
     {
       "addr": "0xfe90d44cff5674fcfda7bd18961786f7fe321b74",
       "handle": "tuan98.ai",
-      "streak": 10,
-      "date": "2026-12-04"
-    },
-    {
-      "addr": "0xed8b69a2653160c92b3faeaf772e601800660d7d",
-      "handle": "tiantian1314.ai",
       "streak": 10,
       "date": "2026-12-04"
     }
@@ -517,9 +517,9 @@
     "0x4d50dd3e57d1f4adade559bd075bca0496aaa29b",
     "0x4f10ebf3f3d3c48f39dd7c6e0f919552acf0464c",
     "0xc725c4a52032780ed7b751f37db2b72f0f30abc2",
+    "0x27e31baf7c9de6ee099e84dea18ae2bf12c3adfa",
     "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
     "0x098f7733742a7845598e6e4a0a7a4d816cff7365",
-    "0x27e31baf7c9de6ee099e84dea18ae2bf12c3adfa",
     "0x0b4b3b70a1b96721bd46f2b0bfe22ea556342217",
     "0xdaee9ef06d9f51254dddcd592ef53a3bf1836383",
     "0x14f395059726c3da2f3e4a1f969c6e61ae844731",
@@ -694,8 +694,8 @@
     21,
     21,
     21,
+    21,
     20,
-    19,
     19,
     18,
     18,
