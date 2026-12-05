@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T02:42:25.067Z",
-  "generatedAtBlock": 137492855,
-  "latestBlock": 137492855,
+  "generatedAt": "2026-12-05T02:52:12.109Z",
+  "generatedAtBlock": 137494193,
+  "latestBlock": 137494193,
   "stats": {
     "streakers": 175,
-    "checkIns": 925,
+    "checkIns": 926,
     "badges": 181,
     "topStreak": 11
   },
@@ -82,18 +82,18 @@
   ],
   "seasonTop10": [
     {
+      "addr": "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
+      "handle": "dicboss.ai",
+      "score": 36,
+      "longest": 11,
+      "total": 11
+    },
+    {
       "addr": "0x91633ae907ee21070d00e7efe4e5ee770095b811",
       "handle": "thanhtung93.ai",
       "score": 34,
       "longest": 11,
       "total": 11
-    },
-    {
-      "addr": "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
-      "handle": "dicboss.ai",
-      "score": 34,
-      "longest": 10,
-      "total": 10
     },
     {
       "addr": "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
+      "handle": "dicboss.ai",
+      "streak": 11,
+      "date": "2026-12-05"
+    },
+    {
       "addr": "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
       "handle": "feizi335.ai",
       "streak": 11,
@@ -256,12 +262,6 @@
       "handle": "coincapital.ai",
       "streak": 7,
       "date": "2026-12-05"
-    },
-    {
-      "addr": "0x51b5a6d3e33d6f837bab23561bfc8f8c4f9bf1aa",
-      "handle": "vpb.ai",
-      "streak": 11,
-      "date": "2026-12-05"
     }
   ],
   "allStreakAddrs": [
@@ -287,6 +287,7 @@
     "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
     "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
     "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
+    "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
     "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0x51b5a6d3e33d6f837bab23561bfc8f8c4f9bf1aa",
     "0x90a55b663170557b73fafab572a46d7e0230df18",
@@ -301,7 +302,6 @@
     "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0xfe993ca6be8c34a57e73271083f1fef20b90d287",
     "0x3f957083443a4e0c998bb4b2ecb7058409dd74a8",
-    "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
     "0xa0558776a5c971ccc8c229f267e526e9ba6509bf",
     "0xe6c8c7998a2c2690fefa8795a92293b02cf033fa",
     "0xfde31b640ab351a8d2db450abad82ac042f1ea34",
@@ -442,8 +442,8 @@
     "0x8e39f4aa6e5786819f1c9247b5d233194270929a"
   ],
   "allSeasonAddrs": [
-    "0x91633ae907ee21070d00e7efe4e5ee770095b811",
     "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
+    "0x91633ae907ee21070d00e7efe4e5ee770095b811",
     "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
     "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
     "0xf8295d390864ae7be6b0b4bbc24ca35f7bdba241",
@@ -619,7 +619,7 @@
     "0x8e39f4aa6e5786819f1c9247b5d233194270929a"
   ],
   "allSeasonScores": [
-    34,
+    36,
     34,
     32,
     32,
