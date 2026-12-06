@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T14:42:16.688Z",
-  "generatedAtBlock": 137780732,
-  "latestBlock": 137780732,
+  "generatedAt": "2026-12-06T14:52:05.676Z",
+  "generatedAtBlock": 137782064,
+  "latestBlock": 137782064,
   "stats": {
     "streakers": 177,
-    "checkIns": 981,
+    "checkIns": 982,
     "badges": 182,
     "topStreak": 12
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
+      "handle": "feizi335.ai",
+      "streak": 12,
+      "date": "2026-12-06"
+    },
+    {
       "addr": "0x4caa9fc3c14ff028b620d88b0aba0a629423edc1",
       "handle": "thangvo.ai",
       "streak": 1,
@@ -256,12 +262,6 @@
       "handle": "molking.ai",
       "streak": 12,
       "date": "2026-12-06"
-    },
-    {
-      "addr": "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
-      "handle": "icapt.ai",
-      "streak": 12,
-      "date": "2026-12-06"
     }
   ],
   "allStreakAddrs": [
@@ -285,6 +285,7 @@
     "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
     "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
     "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
+    "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0xa0558776a5c971ccc8c229f267e526e9ba6509bf",
     "0xe6c8c7998a2c2690fefa8795a92293b02cf033fa",
     "0xfde31b640ab351a8d2db450abad82ac042f1ea34",
@@ -300,7 +301,6 @@
     "0x7cfaa8d55fdc852713c4e5080500582083c4f8e1",
     "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
     "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
-    "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0x90a55b663170557b73fafab572a46d7e0230df18",
     "0xd010bdf93f9fd684c11f53dcedc95ea079624dc3",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
@@ -465,6 +465,7 @@
     "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
     "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
     "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
+    "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0xa0558776a5c971ccc8c229f267e526e9ba6509bf",
     "0xe6c8c7998a2c2690fefa8795a92293b02cf033fa",
     "0xfde31b640ab351a8d2db450abad82ac042f1ea34",
@@ -479,7 +480,6 @@
     "0xe30b546eaedd27c51ed3dc7f4129eb5d5030b0cb",
     "0x7cfaa8d55fdc852713c4e5080500582083c4f8e1",
     "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
-    "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0x90a55b663170557b73fafab572a46d7e0230df18",
     "0xd010bdf93f9fd684c11f53dcedc95ea079624dc3",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
@@ -655,7 +655,7 @@
     35,
     35,
     35,
-    33,
+    35,
     33,
     33,
     33,
