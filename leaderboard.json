@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T06:22:10.704Z",
-  "generatedAtBlock": 137714086,
-  "latestBlock": 137714086,
+  "generatedAt": "2026-12-06T06:32:32.515Z",
+  "generatedAtBlock": 137715421,
+  "latestBlock": 137715421,
   "stats": {
     "streakers": 177,
-    "checkIns": 974,
+    "checkIns": 975,
     "badges": 182,
     "topStreak": 12
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x7a708634559b8d7c7f98388e6a1a6c273d9bca50",
+      "handle": "bnbstock.ai",
+      "streak": 2,
+      "date": "2026-12-06"
+    },
+    {
       "addr": "0xd010bdf93f9fd684c11f53dcedc95ea079624dc3",
       "handle": "farris.ai",
       "streak": 11,
@@ -255,12 +261,6 @@
       "addr": "0x73bc010c18a7b555cf54f5072b7f5137d30cbc4b",
       "handle": "news99.ai",
       "streak": 5,
-      "date": "2026-12-06"
-    },
-    {
-      "addr": "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
-      "handle": "heineken.ai",
-      "streak": 12,
       "date": "2026-12-06"
     }
   ],
@@ -315,10 +315,10 @@
     "0x73bc010c18a7b555cf54f5072b7f5137d30cbc4b",
     "0x6f29df985a9cea4ffd22027b93d50a2133fef0ed",
     "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
+    "0x7a708634559b8d7c7f98388e6a1a6c273d9bca50",
     "0xdabcf25f381ccfd75539de9e0f5d99437fb6d69e",
     "0x31cd5af6eca2daefd119f659a21e85b506427edf",
     "0xd601a839588d9761d663ee6dc478615a6c2e7589",
-    "0x7a708634559b8d7c7f98388e6a1a6c273d9bca50",
     "0xbf95bb6cf94d7cac51de6c5f14e6fe30d5aa7910",
     "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0xfe993ca6be8c34a57e73271083f1fef20b90d287",
@@ -798,7 +798,7 @@
     7,
     7,
     6,
-    3,
+    5,
     3
   ],
   "allReferrerAddrs": [
