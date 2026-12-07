@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T08:12:18.836Z",
-  "generatedAtBlock": 137920669,
-  "latestBlock": 137920669,
+  "generatedAt": "2026-12-07T08:22:11.931Z",
+  "generatedAtBlock": 137922004,
+  "latestBlock": 137922004,
   "stats": {
     "streakers": 177,
     "checkIns": 1024,
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x27e31baf7c9de6ee099e84dea18ae2bf12c3adfa",
+      "handle": "memebook.ai",
+      "streak": 7,
+      "date": "2026-12-07"
+    },
+    {
       "addr": "0xfde31b640ab351a8d2db450abad82ac042f1ea34",
       "handle": "shaffy.ai",
       "streak": 13,
@@ -255,12 +261,6 @@
       "addr": "0xd010bdf93f9fd684c11f53dcedc95ea079624dc3",
       "handle": "farris.ai",
       "streak": 12,
-      "date": "2026-12-07"
-    },
-    {
-      "addr": "0x74f2f1aacce90a56033de104caac15d576433d2d",
-      "handle": "yanyan21.ai",
-      "streak": 2,
       "date": "2026-12-07"
     }
   ],
