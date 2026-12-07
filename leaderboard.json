@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T19:22:32.515Z",
-  "generatedAtBlock": 138009971,
-  "latestBlock": 138009971,
+  "generatedAt": "2026-12-07T19:32:13.611Z",
+  "generatedAtBlock": 138011295,
+  "latestBlock": 138011295,
   "stats": {
-    "streakers": 177,
-    "checkIns": 1026,
+    "streakers": 178,
+    "checkIns": 1027,
     "badges": 182,
     "topStreak": 13
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xcf7370a680d2f7ab4e695bd12e4cefc10b14909c",
+      "handle": "st1.ai",
+      "streak": 1,
+      "date": "2026-12-07"
+    },
+    {
       "addr": "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
       "handle": "tuynker1.ai",
       "streak": 1,
@@ -256,12 +262,6 @@
       "handle": "tiantian1314.ai",
       "streak": 2,
       "date": "2026-12-07"
-    },
-    {
-      "addr": "0x048ceb2060aad92249341d789e025564160157fb",
-      "handle": "molking.ai",
-      "streak": 13,
-      "date": "2026-12-07"
     }
   ],
   "allStreakAddrs": [
@@ -313,6 +313,7 @@
     "0xe7d57f17e258ba7df64e49300c6676da057f9c61",
     "0x7a708634559b8d7c7f98388e6a1a6c273d9bca50",
     "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
+    "0xcf7370a680d2f7ab4e695bd12e4cefc10b14909c",
     "0xe30b546eaedd27c51ed3dc7f4129eb5d5030b0cb",
     "0x7cfaa8d55fdc852713c4e5080500582083c4f8e1",
     "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
@@ -620,7 +621,8 @@
     "0xe3f1e3a27561fd3ad6c0036ce0a41ac7932316b7",
     "0x8e39f4aa6e5786819f1c9247b5d233194270929a",
     "0x7a708634559b8d7c7f98388e6a1a6c273d9bca50",
-    "0xbf95bb6cf94d7cac51de6c5f14e6fe30d5aa7910"
+    "0xbf95bb6cf94d7cac51de6c5f14e6fe30d5aa7910",
+    "0xcf7370a680d2f7ab4e695bd12e4cefc10b14909c"
   ],
   "allSeasonScores": [
     40,
@@ -799,7 +801,8 @@
     8,
     7,
     6,
-    4
+    4,
+    2
   ],
   "allReferrerAddrs": [
     "0xe55ced81314edf295594fecc1ed5f27d5d3b2eae",
