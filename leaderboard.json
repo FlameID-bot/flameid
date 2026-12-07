@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T05:12:17.251Z",
-  "generatedAtBlock": 137896688,
-  "latestBlock": 137896688,
+  "generatedAt": "2026-12-07T05:22:08.380Z",
+  "generatedAtBlock": 137898015,
+  "latestBlock": 137898015,
   "stats": {
     "streakers": 177,
-    "checkIns": 1019,
+    "checkIns": 1020,
     "badges": 182,
     "topStreak": 13
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x83b3fb516295ef382ea5016221fbb22985ed3e6b",
+      "handle": "vodt44.ai",
+      "streak": 8,
+      "date": "2026-12-07"
+    },
+    {
       "addr": "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
       "handle": "feizi335.ai",
       "streak": 13,
@@ -254,12 +260,6 @@
     {
       "addr": "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
       "handle": "niansxx.ai",
-      "streak": 13,
-      "date": "2026-12-07"
-    },
-    {
-      "addr": "0xd3e2e8b3c25639d8e4c98725ee42f5441345568d",
-      "handle": "abusayem.ai",
       "streak": 13,
       "date": "2026-12-07"
     }
@@ -520,9 +520,9 @@
     "0xdabcf25f381ccfd75539de9e0f5d99437fb6d69e",
     "0x31cd5af6eca2daefd119f659a21e85b506427edf",
     "0xd601a839588d9761d663ee6dc478615a6c2e7589",
+    "0x83b3fb516295ef382ea5016221fbb22985ed3e6b",
     "0x098f7733742a7845598e6e4a0a7a4d816cff7365",
     "0x6f29df985a9cea4ffd22027b93d50a2133fef0ed",
-    "0x83b3fb516295ef382ea5016221fbb22985ed3e6b",
     "0x0b4b3b70a1b96721bd46f2b0bfe22ea556342217",
     "0xdaee9ef06d9f51254dddcd592ef53a3bf1836383",
     "0x73bc010c18a7b555cf54f5072b7f5137d30cbc4b",
@@ -699,9 +699,9 @@
     23,
     23,
     23,
+    23,
     22,
     22,
-    21,
     21,
     21,
     20,
