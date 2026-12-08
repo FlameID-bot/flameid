@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T19:32:12.812Z",
-  "generatedAtBlock": 138203175,
-  "latestBlock": 138203175,
+  "generatedAt": "2026-12-08T19:42:10.278Z",
+  "generatedAtBlock": 138204504,
+  "latestBlock": 138204504,
   "stats": {
-    "streakers": 179,
-    "checkIns": 1078,
+    "streakers": 180,
+    "checkIns": 1079,
     "badges": 194,
     "topStreak": 14
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x7c31435e13391d793452a5f2ddeafcf01ae885b6",
+      "handle": "khanhuet.ai",
+      "streak": 1,
+      "date": "2026-12-08"
+    },
+    {
       "addr": "0xfce25b664db7f56d47e58c489e510b01db8f542f",
       "handle": "tuna98.ai",
       "streak": 1,
@@ -255,12 +261,6 @@
       "addr": "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
       "handle": "hayzl.ai",
       "streak": 4,
-      "date": "2026-12-08"
-    },
-    {
-      "addr": "0xfde31b640ab351a8d2db450abad82ac042f1ea34",
-      "handle": "shaffy.ai",
-      "streak": 14,
       "date": "2026-12-08"
     }
   ],
@@ -318,6 +318,7 @@
     "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
     "0xcf7370a680d2f7ab4e695bd12e4cefc10b14909c",
     "0x67d16b3e18668ec0239fbd6f97012bb3fa8858d6",
+    "0x7c31435e13391d793452a5f2ddeafcf01ae885b6",
     "0xe30b546eaedd27c51ed3dc7f4129eb5d5030b0cb",
     "0x7cfaa8d55fdc852713c4e5080500582083c4f8e1",
     "0x90a55b663170557b73fafab572a46d7e0230df18",
@@ -624,7 +625,8 @@
     "0x7a708634559b8d7c7f98388e6a1a6c273d9bca50",
     "0xbf95bb6cf94d7cac51de6c5f14e6fe30d5aa7910",
     "0xcf7370a680d2f7ab4e695bd12e4cefc10b14909c",
-    "0x67d16b3e18668ec0239fbd6f97012bb3fa8858d6"
+    "0x67d16b3e18668ec0239fbd6f97012bb3fa8858d6",
+    "0x7c31435e13391d793452a5f2ddeafcf01ae885b6"
   ],
   "allSeasonScores": [
     43,
@@ -805,6 +807,7 @@
     7,
     5,
     3,
+    2,
     2
   ],
   "allReferrerAddrs": [
