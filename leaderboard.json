@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T03:32:12.345Z",
-  "generatedAtBlock": 138075277,
-  "latestBlock": 138075277,
+  "generatedAt": "2026-12-08T03:42:11.895Z",
+  "generatedAtBlock": 138076611,
+  "latestBlock": 138076611,
   "stats": {
     "streakers": 179,
-    "checkIns": 1065,
+    "checkIns": 1066,
     "badges": 189,
     "topStreak": 14
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x83b3fb516295ef382ea5016221fbb22985ed3e6b",
+      "handle": "vodt44.ai",
+      "streak": 9,
+      "date": "2026-12-08"
+    },
+    {
       "addr": "0xa13a9efa0317cd89aa8de695aa923a01a9b35e0c",
       "handle": "coincapital.ai",
       "streak": 10,
@@ -255,12 +261,6 @@
       "addr": "0x74f2f1aacce90a56033de104caac15d576433d2d",
       "handle": "yanyan21.ai",
       "streak": 3,
-      "date": "2026-12-08"
-    },
-    {
-      "addr": "0xd010bdf93f9fd684c11f53dcedc95ea079624dc3",
-      "handle": "farris.ai",
-      "streak": 13,
       "date": "2026-12-08"
     }
   ],
@@ -513,6 +513,7 @@
     "0x9a6ffc8007ce723ebf61e452788a2ba53e839c4f",
     "0x49d937de3064889204bd56069bae5ae56376eb14",
     "0xca98ba15a720262d294bda791ab14e7ef5ac9f9b",
+    "0x83b3fb516295ef382ea5016221fbb22985ed3e6b",
     "0xe563f043e9cb28136e0ad379a7a87f9a46da6209",
     "0x146a8dc25afdc5af565ec9870550d7992d543ee8",
     "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
@@ -522,7 +523,6 @@
     "0xdabcf25f381ccfd75539de9e0f5d99437fb6d69e",
     "0x31cd5af6eca2daefd119f659a21e85b506427edf",
     "0xd601a839588d9761d663ee6dc478615a6c2e7589",
-    "0x83b3fb516295ef382ea5016221fbb22985ed3e6b",
     "0x73bc010c18a7b555cf54f5072b7f5137d30cbc4b",
     "0x098f7733742a7845598e6e4a0a7a4d816cff7365",
     "0x6f29df985a9cea4ffd22027b93d50a2133fef0ed",
@@ -697,10 +697,10 @@
     26,
     26,
     26,
+    26,
     25,
     25,
     25,
-    24,
     24,
     24,
     24,
