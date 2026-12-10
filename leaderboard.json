@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T00:12:16.093Z",
-  "generatedAtBlock": 138432382,
-  "latestBlock": 138432382,
+  "generatedAt": "2026-12-10T00:22:21.704Z",
+  "generatedAtBlock": 138433710,
+  "latestBlock": 138433710,
   "stats": {
     "streakers": 181,
-    "checkIns": 1140,
+    "checkIns": 1141,
     "badges": 199,
     "topStreak": 16
   },
@@ -45,6 +45,13 @@
       "total": 16
     },
     {
+      "addr": "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
+      "handle": "a1361a.ai",
+      "effective": 16,
+      "longest": 16,
+      "total": 16
+    },
+    {
       "addr": "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
       "handle": "felix27.ai",
       "effective": 16,
@@ -68,13 +75,6 @@
     {
       "addr": "0xf8295d390864ae7be6b0b4bbc24ca35f7bdba241",
       "handle": "nhatlam16.ai",
-      "effective": 15,
-      "longest": 15,
-      "total": 15
-    },
-    {
-      "addr": "0x5313fd9a277175b681509a486d055dc95d207a6f",
-      "handle": "kingmeme.ai",
       "effective": 15,
       "longest": 15,
       "total": 15
@@ -117,6 +117,13 @@
       "total": 16
     },
     {
+      "addr": "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
+      "handle": "a1361a.ai",
+      "score": 47,
+      "longest": 16,
+      "total": 16
+    },
+    {
       "addr": "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
       "handle": "felix27.ai",
       "score": 47,
@@ -140,13 +147,6 @@
     {
       "addr": "0xf8295d390864ae7be6b0b4bbc24ca35f7bdba241",
       "handle": "nhatlam16.ai",
-      "score": 45,
-      "longest": 15,
-      "total": 15
-    },
-    {
-      "addr": "0x5313fd9a277175b681509a486d055dc95d207a6f",
-      "handle": "kingmeme.ai",
       "score": 45,
       "longest": 15,
       "total": 15
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
+      "handle": "a1361a.ai",
+      "streak": 16,
+      "date": "2026-12-10"
+    },
+    {
       "addr": "0xccf59445de8633c6ff5e5105c7f560c306514e09",
       "handle": "aruljp2211.ai",
       "streak": 15,
@@ -256,12 +262,6 @@
       "handle": "linhda.ai",
       "streak": 1,
       "date": "2026-12-10"
-    },
-    {
-      "addr": "0xb5ac22ea1f7d7420aa03b70dad3717cf9534d7a1",
-      "handle": "shinbaby.ai",
-      "streak": 3,
-      "date": "2026-12-10"
     }
   ],
   "allStreakAddrs": [
@@ -270,6 +270,7 @@
     "0xf66cc2c9f3312f23bf2f4b5c2ab2146647bbe413",
     "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
     "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
+    "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
     "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
     "0x91633ae907ee21070d00e7efe4e5ee770095b811",
@@ -286,7 +287,6 @@
     "0xe6c8c7998a2c2690fefa8795a92293b02cf033fa",
     "0xfde31b640ab351a8d2db450abad82ac042f1ea34",
     "0x51b5a6d3e33d6f837bab23561bfc8f8c4f9bf1aa",
-    "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
     "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
@@ -453,6 +453,7 @@
     "0xf66cc2c9f3312f23bf2f4b5c2ab2146647bbe413",
     "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
     "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
+    "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
     "0x91633ae907ee21070d00e7efe4e5ee770095b811",
     "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
@@ -469,7 +470,6 @@
     "0xe6c8c7998a2c2690fefa8795a92293b02cf033fa",
     "0xfde31b640ab351a8d2db450abad82ac042f1ea34",
     "0x51b5a6d3e33d6f837bab23561bfc8f8c4f9bf1aa",
-    "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
     "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
@@ -638,7 +638,7 @@
     47,
     47,
     47,
-    45,
+    47,
     45,
     45,
     45,
