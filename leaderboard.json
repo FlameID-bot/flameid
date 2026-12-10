@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T01:32:42.667Z",
-  "generatedAtBlock": 138443047,
-  "latestBlock": 138443047,
+  "generatedAt": "2026-12-10T01:42:16.694Z",
+  "generatedAtBlock": 138444374,
+  "latestBlock": 138444374,
   "stats": {
     "streakers": 181,
-    "checkIns": 1154,
+    "checkIns": 1155,
     "badges": 199,
     "topStreak": 16
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x8e5282cba82988328f0c3febfe8f474a754bba6c",
+      "handle": "deniwrh.ai",
+      "streak": 2,
+      "date": "2026-12-10"
+    },
+    {
       "addr": "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
       "handle": "icapt.ai",
       "streak": 16,
@@ -256,12 +262,6 @@
       "handle": "yeonvi.ai",
       "streak": 16,
       "date": "2026-12-10"
-    },
-    {
-      "addr": "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
-      "handle": "leethyb.ai",
-      "streak": 16,
-      "date": "2026-12-10"
     }
   ],
   "allStreakAddrs": [
@@ -308,11 +308,11 @@
     "0xfce25b664db7f56d47e58c489e510b01db8f542f",
     "0x67d16b3e18668ec0239fbd6f97012bb3fa8858d6",
     "0xd601a839588d9761d663ee6dc478615a6c2e7589",
+    "0x8e5282cba82988328f0c3febfe8f474a754bba6c",
     "0x1ef88cec43ce7b8528275f03944b84964ef893b7",
     "0xcad6e229ad2e37661b8cc5034d8a8ce176b1b7ea",
     "0x7c31435e13391d793452a5f2ddeafcf01ae885b6",
     "0x6fcbcf98c75fe0c4241ad7c8dbaf84e8ba7870d4",
-    "0x8e5282cba82988328f0c3febfe8f474a754bba6c",
     "0xb07c7796ebfc05b5d3c7c5756f119936c499fa2f",
     "0xab2f7dc213526cec86ea5612b8f847b2880d9996",
     "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
@@ -523,11 +523,11 @@
     "0x73bc010c18a7b555cf54f5072b7f5137d30cbc4b",
     "0x4d50dd3e57d1f4adade559bd075bca0496aaa29b",
     "0x4f10ebf3f3d3c48f39dd7c6e0f919552acf0464c",
+    "0x8e5282cba82988328f0c3febfe8f474a754bba6c",
     "0xdabcf25f381ccfd75539de9e0f5d99437fb6d69e",
     "0x31cd5af6eca2daefd119f659a21e85b506427edf",
     "0x098f7733742a7845598e6e4a0a7a4d816cff7365",
     "0x6f29df985a9cea4ffd22027b93d50a2133fef0ed",
-    "0x8e5282cba82988328f0c3febfe8f474a754bba6c",
     "0x0b4b3b70a1b96721bd46f2b0bfe22ea556342217",
     "0xdaee9ef06d9f51254dddcd592ef53a3bf1836383",
     "0xc725c4a52032780ed7b751f37db2b72f0f30abc2",
@@ -708,9 +708,9 @@
     27,
     26,
     26,
+    26,
     25,
     25,
-    24,
     24,
     24,
     23,
