@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T09:02:26.889Z",
-  "generatedAtBlock": 138886673,
-  "latestBlock": 138886673,
+  "generatedAt": "2026-12-12T09:12:08.868Z",
+  "generatedAtBlock": 138888008,
+  "latestBlock": 138888008,
   "stats": {
     "streakers": 181,
-    "checkIns": 1218,
+    "checkIns": 1219,
     "badges": 200,
     "topStreak": 18
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xcf7370a680d2f7ab4e695bd12e4cefc10b14909c",
+      "handle": "st1.ai",
+      "streak": 1,
+      "date": "2026-12-12"
+    },
+    {
       "addr": "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
       "handle": "babies.ai",
       "streak": 16,
@@ -256,12 +262,6 @@
       "handle": "yeonvi.ai",
       "streak": 18,
       "date": "2026-12-12"
-    },
-    {
-      "addr": "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
-      "handle": "leethyb.ai",
-      "streak": 18,
-      "date": "2026-12-12"
     }
   ],
   "allStreakAddrs": [
@@ -296,6 +296,7 @@
     "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
     "0xd601a839588d9761d663ee6dc478615a6c2e7589",
+    "0xcf7370a680d2f7ab4e695bd12e4cefc10b14909c",
     "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0x5313fd9a277175b681509a486d055dc95d207a6f",
     "0x5560a51444674c4d38952ba5dc751b6e0a5da743",
@@ -444,7 +445,6 @@
     "0xe3f1e3a27561fd3ad6c0036ce0a41ac7932316b7",
     "0x8e39f4aa6e5786819f1c9247b5d233194270929a",
     "0xbf95bb6cf94d7cac51de6c5f14e6fe30d5aa7910",
-    "0xcf7370a680d2f7ab4e695bd12e4cefc10b14909c",
     "0xb07c7796ebfc05b5d3c7c5756f119936c499fa2f"
   ],
   "allSeasonAddrs": [
@@ -810,7 +810,7 @@
     11,
     9,
     8,
-    7,
+    8,
     5
   ],
   "allReferrerAddrs": [
