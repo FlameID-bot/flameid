@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T05:22:36.748Z",
-  "generatedAtBlock": 138857403,
-  "latestBlock": 138857403,
+  "generatedAt": "2026-12-12T05:32:06.902Z",
+  "generatedAtBlock": 138858737,
+  "latestBlock": 138858737,
   "stats": {
     "streakers": 181,
-    "checkIns": 1216,
+    "checkIns": 1217,
     "badges": 200,
     "topStreak": 18
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
+      "handle": "icapt.ai",
+      "streak": 18,
+      "date": "2026-12-12"
+    },
+    {
       "addr": "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
       "handle": "jsraaa.ai",
       "streak": 2,
@@ -256,12 +262,6 @@
       "handle": "tuynker1.ai",
       "streak": 6,
       "date": "2026-12-12"
-    },
-    {
-      "addr": "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
-      "handle": "minhdien336.ai",
-      "streak": 18,
-      "date": "2026-12-12"
     }
   ],
   "allStreakAddrs": [
@@ -280,8 +280,8 @@
     "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
-    "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
+    "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
     "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
     "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
@@ -463,8 +463,8 @@
     "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
-    "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
+    "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
     "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0x5313fd9a277175b681509a486d055dc95d207a6f",
@@ -646,7 +646,7 @@
     53,
     53,
     53,
-    51,
+    53,
     51,
     50,
     49,
