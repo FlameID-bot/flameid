@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T04:22:06.580Z",
-  "generatedAtBlock": 138849407,
-  "latestBlock": 138849407,
+  "generatedAt": "2026-12-12T04:32:08.369Z",
+  "generatedAtBlock": 138850741,
+  "latestBlock": 138850741,
   "stats": {
     "streakers": 181,
-    "checkIns": 1215,
+    "checkIns": 1216,
     "badges": 200,
     "topStreak": 18
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
+      "handle": "jsraaa.ai",
+      "streak": 2,
+      "date": "2026-12-12"
+    },
+    {
       "addr": "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
       "handle": "dicboss.ai",
       "streak": 1,
@@ -256,12 +262,6 @@
       "handle": "minhdien336.ai",
       "streak": 18,
       "date": "2026-12-12"
-    },
-    {
-      "addr": "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
-      "handle": "dii72.ai",
-      "streak": 18,
-      "date": "2026-12-12"
     }
   ],
   "allStreakAddrs": [
@@ -293,8 +293,8 @@
     "0x6fcbcf98c75fe0c4241ad7c8dbaf84e8ba7870d4",
     "0x8e5282cba82988328f0c3febfe8f474a754bba6c",
     "0xa13a9efa0317cd89aa8de695aa923a01a9b35e0c",
-    "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
     "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
+    "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
     "0xd601a839588d9761d663ee6dc478615a6c2e7589",
     "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0x5313fd9a277175b681509a486d055dc95d207a6f",
@@ -502,9 +502,9 @@
     "0x27e31baf7c9de6ee099e84dea18ae2bf12c3adfa",
     "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
     "0xa13a9efa0317cd89aa8de695aa923a01a9b35e0c",
+    "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0x70ce76b00ba4be36c4bcf4ea70513a12cdbd3a60",
     "0xe55ced81314edf295594fecc1ed5f27d5d3b2eae",
-    "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0x83b3fb516295ef382ea5016221fbb22985ed3e6b",
     "0xd601a839588d9761d663ee6dc478615a6c2e7589",
     "0x051cbe14ed9ed27808002340f2a01d215abb9c28",
@@ -685,9 +685,9 @@
     35,
     34,
     34,
+    34,
     33,
     33,
-    32,
     32,
     31,
     31,
