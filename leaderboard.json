@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T01:02:32.713Z",
-  "generatedAtBlock": 138822754,
-  "latestBlock": 138822754,
+  "generatedAt": "2026-12-12T01:12:16.138Z",
+  "generatedAtBlock": 138824088,
+  "latestBlock": 138824088,
   "stats": {
     "streakers": 181,
-    "checkIns": 1213,
+    "checkIns": 1214,
     "badges": 200,
     "topStreak": 18
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
+      "handle": "tungzu89.ai",
+      "streak": 18,
+      "date": "2026-12-12"
+    },
+    {
       "addr": "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
       "handle": "heineken.ai",
       "streak": 18,
@@ -256,12 +262,6 @@
       "handle": "apples.ai",
       "streak": 18,
       "date": "2026-12-12"
-    },
-    {
-      "addr": "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
-      "handle": "a1361a.ai",
-      "streak": 18,
-      "date": "2026-12-12"
     }
   ],
   "allStreakAddrs": [
@@ -277,10 +277,10 @@
     "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
     "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
     "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
+    "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
     "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
-    "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
     "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
@@ -460,10 +460,10 @@
     "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
     "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
     "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
+    "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
     "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
-    "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
     "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
@@ -645,7 +645,7 @@
     53,
     53,
     53,
-    51,
+    53,
     51,
     51,
     50,
