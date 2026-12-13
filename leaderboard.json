@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T11:22:10.537Z",
-  "generatedAtBlock": 139097144,
-  "latestBlock": 139097144,
+  "generatedAt": "2026-12-13T11:32:14.161Z",
+  "generatedAtBlock": 139098476,
+  "latestBlock": 139098476,
   "stats": {
     "streakers": 181,
-    "checkIns": 1248,
+    "checkIns": 1249,
     "badges": 200,
     "topStreak": 19
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
+      "handle": "icapt.ai",
+      "streak": 19,
+      "date": "2026-12-13"
+    },
+    {
       "addr": "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
       "handle": "jsraaa.ai",
       "streak": 3,
@@ -254,12 +260,6 @@
     {
       "addr": "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
       "handle": "leethyb.ai",
-      "streak": 19,
-      "date": "2026-12-13"
-    },
-    {
-      "addr": "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
-      "handle": "yeonvi.ai",
       "streak": 19,
       "date": "2026-12-13"
     }
@@ -647,7 +647,7 @@
     56,
     56,
     56,
-    54,
+    56,
     53,
     50,
     50,
