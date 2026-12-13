@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T03:12:18.622Z",
-  "generatedAtBlock": 139031838,
-  "latestBlock": 139031838,
+  "generatedAt": "2026-12-13T03:22:11.872Z",
+  "generatedAtBlock": 139033170,
+  "latestBlock": 139033170,
   "stats": {
     "streakers": 181,
-    "checkIns": 1246,
+    "checkIns": 1247,
     "badges": 200,
     "topStreak": 19
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
+      "handle": "babies.ai",
+      "streak": 17,
+      "date": "2026-12-13"
+    },
+    {
       "addr": "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
       "handle": "dicboss.ai",
       "streak": 2,
@@ -255,12 +261,6 @@
       "addr": "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
       "handle": "tuynker1.ai",
       "streak": 7,
-      "date": "2026-12-13"
-    },
-    {
-      "addr": "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
-      "handle": "minhdien336.ai",
-      "streak": 19,
       "date": "2026-12-13"
     }
   ],
@@ -466,8 +466,8 @@
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
-    "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
+    "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0x5313fd9a277175b681509a486d055dc95d207a6f",
     "0x5560a51444674c4d38952ba5dc751b6e0a5da743",
     "0x048ceb2060aad92249341d789e025564160157fb",
@@ -650,7 +650,7 @@
     54,
     53,
     50,
-    48,
+    50,
     48,
     48,
     48,
