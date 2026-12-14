@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T16:22:07.588Z",
-  "generatedAtBlock": 139328887,
-  "latestBlock": 139328887,
+  "generatedAt": "2026-12-14T16:32:09.607Z",
+  "generatedAtBlock": 139330216,
+  "latestBlock": 139330216,
   "stats": {
     "streakers": 181,
-    "checkIns": 1279,
+    "checkIns": 1280,
     "badges": 200,
     "topStreak": 20
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
+      "handle": "hayzl.ai",
+      "streak": 1,
+      "date": "2026-12-14"
+    },
+    {
       "addr": "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
       "handle": "icapt.ai",
       "streak": 20,
@@ -256,12 +262,6 @@
       "handle": "heineken.ai",
       "streak": 20,
       "date": "2026-12-14"
-    },
-    {
-      "addr": "0xf4ea26675e6ed4dd31562303fde9e966b3186713",
-      "handle": "tuan1006.ai",
-      "streak": 7,
-      "date": "2026-12-14"
     }
   ],
   "allStreakAddrs": [
@@ -295,6 +295,7 @@
     "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
     "0xd3e2e8b3c25639d8e4c98725ee42f5441345568d",
     "0xd601a839588d9761d663ee6dc478615a6c2e7589",
+    "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
     "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0x5313fd9a277175b681509a486d055dc95d207a6f",
     "0x5560a51444674c4d38952ba5dc751b6e0a5da743",
@@ -339,7 +340,6 @@
     "0xca98ba15a720262d294bda791ab14e7ef5ac9f9b",
     "0xe563f043e9cb28136e0ad379a7a87f9a46da6209",
     "0x146a8dc25afdc5af565ec9870550d7992d543ee8",
-    "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
     "0xc725c4a52032780ed7b751f37db2b72f0f30abc2",
     "0x4d50dd3e57d1f4adade559bd075bca0496aaa29b",
     "0x4f10ebf3f3d3c48f39dd7c6e0f919552acf0464c",
@@ -503,10 +503,10 @@
     "0xd3e2e8b3c25639d8e4c98725ee42f5441345568d",
     "0xa13a9efa0317cd89aa8de695aa923a01a9b35e0c",
     "0x70ce76b00ba4be36c4bcf4ea70513a12cdbd3a60",
+    "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
     "0xe55ced81314edf295594fecc1ed5f27d5d3b2eae",
     "0x83b3fb516295ef382ea5016221fbb22985ed3e6b",
     "0xd601a839588d9761d663ee6dc478615a6c2e7589",
-    "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
     "0x051cbe14ed9ed27808002340f2a01d215abb9c28",
     "0x964a938ea625cf8c3305c24dc680349b041b59e4",
     "0xfc8b7ad43b7f407d659b72588f4fb197402cf9ce",
@@ -687,7 +687,7 @@
     36,
     35,
     35,
-    34,
+    35,
     34,
     34,
     33,
