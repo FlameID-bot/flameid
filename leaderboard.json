@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T18:52:09.884Z",
-  "generatedAtBlock": 139732452,
-  "latestBlock": 139732452,
+  "generatedAt": "2026-12-16T19:02:10.441Z",
+  "generatedAtBlock": 139733779,
+  "latestBlock": 139733779,
   "stats": {
-    "streakers": 181,
-    "checkIns": 1328,
+    "streakers": 182,
+    "checkIns": 1329,
     "badges": 200,
     "topStreak": 22
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x762aaa2770197f17b1be7028188b40e2fdf09347",
+      "handle": "tdpl.ai",
+      "streak": 1,
+      "date": "2026-12-16"
+    },
+    {
       "addr": "0x5ed282d3b488fb54cb0204ace1627e7434e2ec20",
       "handle": "sierrablue1102.ai",
       "streak": 22,
@@ -256,12 +262,6 @@
       "handle": "tuynker1.ai",
       "streak": 10,
       "date": "2026-12-16"
-    },
-    {
-      "addr": "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
-      "handle": "minhdien336.ai",
-      "streak": 22,
-      "date": "2026-12-16"
     }
   ],
   "allStreakAddrs": [
@@ -293,6 +293,7 @@
     "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
     "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
+    "0x762aaa2770197f17b1be7028188b40e2fdf09347",
     "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0xd3e2e8b3c25639d8e4c98725ee42f5441345568d",
     "0x5313fd9a277175b681509a486d055dc95d207a6f",
@@ -628,7 +629,8 @@
     "0xbf95bb6cf94d7cac51de6c5f14e6fe30d5aa7910",
     "0x7c31435e13391d793452a5f2ddeafcf01ae885b6",
     "0xcf7370a680d2f7ab4e695bd12e4cefc10b14909c",
-    "0xb07c7796ebfc05b5d3c7c5756f119936c499fa2f"
+    "0xb07c7796ebfc05b5d3c7c5756f119936c499fa2f",
+    "0x762aaa2770197f17b1be7028188b40e2fdf09347"
   ],
   "allSeasonScores": [
     64,
@@ -811,7 +813,8 @@
     13,
     12,
     12,
-    9
+    9,
+    2
   ],
   "allReferrerAddrs": [
     "0xe55ced81314edf295594fecc1ed5f27d5d3b2eae",
