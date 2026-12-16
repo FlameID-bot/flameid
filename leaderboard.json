@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T23:02:16.305Z",
-  "generatedAtBlock": 139765772,
-  "latestBlock": 139765772,
+  "generatedAt": "2026-12-16T23:12:18.717Z",
+  "generatedAtBlock": 139767118,
+  "latestBlock": 139767118,
   "stats": {
     "streakers": 182,
-    "checkIns": 1329,
+    "checkIns": 1330,
     "badges": 200,
     "topStreak": 22
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
+      "handle": "icapt.ai",
+      "streak": 22,
+      "date": "2026-12-16"
+    },
+    {
       "addr": "0x762aaa2770197f17b1be7028188b40e2fdf09347",
       "handle": "tdpl.ai",
       "streak": 1,
@@ -256,12 +262,6 @@
       "handle": "yeonvi.ai",
       "streak": 22,
       "date": "2026-12-16"
-    },
-    {
-      "addr": "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
-      "handle": "tuynker1.ai",
-      "streak": 10,
-      "date": "2026-12-16"
     }
   ],
   "allStreakAddrs": [
@@ -279,9 +279,9 @@
     "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
+    "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0x91633ae907ee21070d00e7efe4e5ee770095b811",
     "0xf8295d390864ae7be6b0b4bbc24ca35f7bdba241",
-    "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
     "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
     "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
@@ -463,9 +463,9 @@
     "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
+    "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0x91633ae907ee21070d00e7efe4e5ee770095b811",
     "0xf8295d390864ae7be6b0b4bbc24ca35f7bdba241",
-    "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
     "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
     "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
@@ -648,7 +648,7 @@
     64,
     64,
     64,
-    62,
+    64,
     62,
     62,
     57,
