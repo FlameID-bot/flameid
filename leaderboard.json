@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T13:12:18.849Z",
+  "generatedAt": "2026-12-16T13:22:52.493Z",
   "generatedAtBlock": 139687130,
-  "latestBlock": 139687130,
+  "latestBlock": 139688466,
   "stats": {
     "streakers": 181,
-    "checkIns": 1326,
+    "checkIns": 1327,
     "badges": 200,
     "topStreak": 22
   },
@@ -483,8 +483,8 @@
     "0xfce25b664db7f56d47e58c489e510b01db8f542f",
     "0xfe90d44cff5674fcfda7bd18961786f7fe321b74",
     "0x6fcbcf98c75fe0c4241ad7c8dbaf84e8ba7870d4",
-    "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
+    "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0xe30b546eaedd27c51ed3dc7f4129eb5d5030b0cb",
     "0x7cfaa8d55fdc852713c4e5080500582083c4f8e1",
     "0x90a55b663170557b73fafab572a46d7e0230df18",
@@ -667,7 +667,7 @@
     46,
     45,
     45,
-    43,
+    45,
     42,
     42,
     42,
