@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T01:12:20.348Z",
-  "generatedAtBlock": 139783104,
-  "latestBlock": 139783104,
+  "generatedAt": "2026-12-17T01:22:23.314Z",
+  "generatedAtBlock": 139784466,
+  "latestBlock": 139784466,
   "stats": {
     "streakers": 182,
-    "checkIns": 1346,
+    "checkIns": 1347,
     "badges": 200,
     "topStreak": 23
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
+      "handle": "icapt.ai",
+      "streak": 23,
+      "date": "2026-12-17"
+    },
+    {
       "addr": "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
       "handle": "86868.ai",
       "streak": 23,
@@ -256,12 +262,6 @@
       "handle": "a1361a.ai",
       "streak": 23,
       "date": "2026-12-17"
-    },
-    {
-      "addr": "0xccf59445de8633c6ff5e5105c7f560c306514e09",
-      "handle": "aruljp2211.ai",
-      "streak": 22,
-      "date": "2026-12-17"
     }
   ],
   "allStreakAddrs": [
@@ -277,9 +277,9 @@
     "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
     "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
+    "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
-    "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
     "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
     "0x67d16b3e18668ec0239fbd6f97012bb3fa8858d6",
@@ -461,9 +461,9 @@
     "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
     "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
+    "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
-    "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
     "0x91633ae907ee21070d00e7efe4e5ee770095b811",
     "0xf8295d390864ae7be6b0b4bbc24ca35f7bdba241",
@@ -645,7 +645,7 @@
     66,
     66,
     66,
-    64,
+    66,
     64,
     64,
     64,
