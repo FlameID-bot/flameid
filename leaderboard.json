@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T00:32:47.084Z",
-  "generatedAtBlock": 140161641,
-  "latestBlock": 140161641,
+  "generatedAt": "2026-12-19T00:42:30.740Z",
+  "generatedAtBlock": 140162986,
+  "latestBlock": 140162986,
   "stats": {
     "streakers": 182,
-    "checkIns": 1379,
+    "checkIns": 1384,
     "badges": 200,
     "topStreak": 25
   },
@@ -24,8 +24,36 @@
       "total": 25
     },
     {
+      "addr": "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
+      "handle": "minhdien336.ai",
+      "effective": 25,
+      "longest": 25,
+      "total": 25
+    },
+    {
       "addr": "0xf66cc2c9f3312f23bf2f4b5c2ab2146647bbe413",
       "handle": "nghuy29.ai",
+      "effective": 25,
+      "longest": 25,
+      "total": 25
+    },
+    {
+      "addr": "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
+      "handle": "dii72.ai",
+      "effective": 25,
+      "longest": 25,
+      "total": 25
+    },
+    {
+      "addr": "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
+      "handle": "leethyb.ai",
+      "effective": 25,
+      "longest": 25,
+      "total": 25
+    },
+    {
+      "addr": "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
+      "handle": "yeonvi.ai",
       "effective": 25,
       "longest": 25,
       "total": 25
@@ -50,34 +78,6 @@
       "effective": 25,
       "longest": 25,
       "total": 25
-    },
-    {
-      "addr": "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
-      "handle": "minhdien336.ai",
-      "effective": 24,
-      "longest": 24,
-      "total": 24
-    },
-    {
-      "addr": "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
-      "handle": "dii72.ai",
-      "effective": 24,
-      "longest": 24,
-      "total": 24
-    },
-    {
-      "addr": "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
-      "handle": "niansxx.ai",
-      "effective": 24,
-      "longest": 24,
-      "total": 24
-    },
-    {
-      "addr": "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
-      "handle": "leethyb.ai",
-      "effective": 24,
-      "longest": 24,
-      "total": 24
     }
   ],
   "seasonTop10": [
@@ -96,8 +96,36 @@
       "total": 25
     },
     {
+      "addr": "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
+      "handle": "minhdien336.ai",
+      "score": 70,
+      "longest": 25,
+      "total": 25
+    },
+    {
       "addr": "0xf66cc2c9f3312f23bf2f4b5c2ab2146647bbe413",
       "handle": "nghuy29.ai",
+      "score": 70,
+      "longest": 25,
+      "total": 25
+    },
+    {
+      "addr": "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
+      "handle": "dii72.ai",
+      "score": 70,
+      "longest": 25,
+      "total": 25
+    },
+    {
+      "addr": "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
+      "handle": "leethyb.ai",
+      "score": 70,
+      "longest": 25,
+      "total": 25
+    },
+    {
+      "addr": "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
+      "handle": "yeonvi.ai",
       "score": 70,
       "longest": 25,
       "total": 25
@@ -122,34 +150,6 @@
       "score": 70,
       "longest": 25,
       "total": 25
-    },
-    {
-      "addr": "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
-      "handle": "minhdien336.ai",
-      "score": 68,
-      "longest": 24,
-      "total": 24
-    },
-    {
-      "addr": "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
-      "handle": "dii72.ai",
-      "score": 68,
-      "longest": 24,
-      "total": 24
-    },
-    {
-      "addr": "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
-      "handle": "niansxx.ai",
-      "score": 68,
-      "longest": 24,
-      "total": 24
-    },
-    {
-      "addr": "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
-      "handle": "leethyb.ai",
-      "score": 68,
-      "longest": 24,
-      "total": 24
     }
   ],
   "topReferrers": [
@@ -204,6 +204,36 @@
   ],
   "recent": [
     {
+      "addr": "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
+      "handle": "leethyb.ai",
+      "streak": 25,
+      "date": "2026-12-19"
+    },
+    {
+      "addr": "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
+      "handle": "tuynker1.ai",
+      "streak": 13,
+      "date": "2026-12-19"
+    },
+    {
+      "addr": "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
+      "handle": "yeonvi.ai",
+      "streak": 25,
+      "date": "2026-12-19"
+    },
+    {
+      "addr": "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
+      "handle": "minhdien336.ai",
+      "streak": 25,
+      "date": "2026-12-19"
+    },
+    {
+      "addr": "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
+      "handle": "dii72.ai",
+      "streak": 25,
+      "date": "2026-12-19"
+    },
+    {
       "addr": "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
       "handle": "apples.ai",
       "streak": 25,
@@ -232,50 +262,20 @@
       "handle": "86868.ai",
       "streak": 25,
       "date": "2026-12-19"
-    },
-    {
-      "addr": "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
-      "handle": "iotex.ai",
-      "streak": 25,
-      "date": "2026-12-19"
-    },
-    {
-      "addr": "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
-      "handle": "hayzl.ai",
-      "streak": 6,
-      "date": "2026-12-19"
-    },
-    {
-      "addr": "0xf66cc2c9f3312f23bf2f4b5c2ab2146647bbe413",
-      "handle": "nghuy29.ai",
-      "streak": 25,
-      "date": "2026-12-19"
-    },
-    {
-      "addr": "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
-      "handle": "felix27.ai",
-      "streak": 25,
-      "date": "2026-12-19"
-    },
-    {
-      "addr": "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
-      "handle": "jsraaa.ai",
-      "streak": 8,
-      "date": "2026-12-18"
     }
   ],
   "allStreakAddrs": [
     "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
     "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
+    "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
     "0xf66cc2c9f3312f23bf2f4b5c2ab2146647bbe413",
+    "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
+    "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
+    "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
     "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
     "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
-    "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
-    "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
     "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
-    "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
-    "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
     "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
@@ -451,15 +451,15 @@
   "allSeasonAddrs": [
     "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
     "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
+    "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
     "0xf66cc2c9f3312f23bf2f4b5c2ab2146647bbe413",
+    "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
+    "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
+    "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
     "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
     "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
-    "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
-    "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
     "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
-    "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
-    "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
     "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
@@ -639,10 +639,10 @@
     70,
     70,
     70,
-    68,
-    68,
-    68,
-    68,
+    70,
+    70,
+    70,
+    70,
     68,
     68,
     68,
@@ -652,7 +652,7 @@
     64,
     62,
     58,
-    55,
+    57,
     52,
     50,
     50,
