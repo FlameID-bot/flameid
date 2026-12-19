@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T04:22:31.598Z",
-  "generatedAtBlock": 140192256,
-  "latestBlock": 140192256,
+  "generatedAt": "2026-12-19T04:32:15.350Z",
+  "generatedAtBlock": 140193593,
+  "latestBlock": 140193593,
   "stats": {
     "streakers": 182,
-    "checkIns": 1387,
+    "checkIns": 1388,
     "badges": 200,
     "topStreak": 25
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x762aaa2770197f17b1be7028188b40e2fdf09347",
+      "handle": "tdpl.ai",
+      "streak": 4,
+      "date": "2026-12-19"
+    },
+    {
       "addr": "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
       "handle": "jsraaa.ai",
       "streak": 9,
@@ -254,12 +260,6 @@
     {
       "addr": "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
       "handle": "apples.ai",
-      "streak": 25,
-      "date": "2026-12-19"
-    },
-    {
-      "addr": "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
-      "handle": "a1361a.ai",
       "streak": 25,
       "date": "2026-12-19"
     }
@@ -814,7 +814,7 @@
     15,
     15,
     12,
-    9
+    11
   ],
   "allReferrerAddrs": [
     "0xe55ced81314edf295594fecc1ed5f27d5d3b2eae",
