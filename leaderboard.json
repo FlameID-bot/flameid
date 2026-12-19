@@ -1,14 +1,21 @@
 {
-  "generatedAt": "2026-12-19T00:22:13.383Z",
-  "generatedAtBlock": 140160266,
-  "latestBlock": 140160266,
+  "generatedAt": "2026-12-19T00:32:47.084Z",
+  "generatedAtBlock": 140161641,
+  "latestBlock": 140161641,
   "stats": {
     "streakers": 182,
-    "checkIns": 1378,
+    "checkIns": 1379,
     "badges": 200,
     "topStreak": 25
   },
   "streakTop10": [
+    {
+      "addr": "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
+      "handle": "apples.ai",
+      "effective": 25,
+      "longest": 25,
+      "total": 25
+    },
     {
       "addr": "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
       "handle": "iotex.ai",
@@ -43,13 +50,6 @@
       "effective": 25,
       "longest": 25,
       "total": 25
-    },
-    {
-      "addr": "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
-      "handle": "apples.ai",
-      "effective": 24,
-      "longest": 24,
-      "total": 24
     },
     {
       "addr": "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
@@ -82,6 +82,13 @@
   ],
   "seasonTop10": [
     {
+      "addr": "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
+      "handle": "apples.ai",
+      "score": 70,
+      "longest": 25,
+      "total": 25
+    },
+    {
       "addr": "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
       "handle": "iotex.ai",
       "score": 70,
@@ -115,13 +122,6 @@
       "score": 70,
       "longest": 25,
       "total": 25
-    },
-    {
-      "addr": "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
-      "handle": "apples.ai",
-      "score": 68,
-      "longest": 24,
-      "total": 24
     },
     {
       "addr": "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
+      "handle": "apples.ai",
+      "streak": 25,
+      "date": "2026-12-19"
+    },
+    {
       "addr": "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
       "handle": "a1361a.ai",
       "streak": 25,
@@ -256,21 +262,15 @@
       "handle": "jsraaa.ai",
       "streak": 8,
       "date": "2026-12-18"
-    },
-    {
-      "addr": "0x762aaa2770197f17b1be7028188b40e2fdf09347",
-      "handle": "tdpl.ai",
-      "streak": 3,
-      "date": "2026-12-18"
     }
   ],
   "allStreakAddrs": [
+    "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
     "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
     "0xf66cc2c9f3312f23bf2f4b5c2ab2146647bbe413",
     "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
     "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
-    "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
     "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
     "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
     "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
@@ -449,12 +449,12 @@
     "0xb07c7796ebfc05b5d3c7c5756f119936c499fa2f"
   ],
   "allSeasonAddrs": [
+    "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
     "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
     "0xf66cc2c9f3312f23bf2f4b5c2ab2146647bbe413",
     "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
     "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
-    "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
     "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
     "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
     "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
@@ -638,7 +638,7 @@
     70,
     70,
     70,
-    68,
+    70,
     68,
     68,
     68,
