@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T22:42:16.121Z",
-  "generatedAtBlock": 140530804,
-  "latestBlock": 140530804,
+  "generatedAt": "2026-12-20T22:52:20.489Z",
+  "generatedAtBlock": 140532123,
+  "latestBlock": 140532123,
   "stats": {
     "streakers": 182,
-    "checkIns": 1407,
+    "checkIns": 1408,
     "badges": 200,
     "topStreak": 26
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
+      "handle": "icapt.ai",
+      "streak": 1,
+      "date": "2026-12-20"
+    },
+    {
       "addr": "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
       "handle": "babies.ai",
       "streak": 1,
@@ -256,12 +262,6 @@
       "handle": "tuynker1.ai",
       "streak": 14,
       "date": "2026-12-20"
-    },
-    {
-      "addr": "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
-      "handle": "minhdien336.ai",
-      "streak": 26,
-      "date": "2026-12-20"
     }
   ],
   "allStreakAddrs": [
@@ -283,9 +283,9 @@
     "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
     "0x762aaa2770197f17b1be7028188b40e2fdf09347",
+    "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
-    "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0x5ed282d3b488fb54cb0204ace1627e7434e2ec20",
     "0x91633ae907ee21070d00e7efe4e5ee770095b811",
     "0xf8295d390864ae7be6b0b4bbc24ca35f7bdba241",
@@ -462,7 +462,6 @@
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
     "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
-    "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0x5ed282d3b488fb54cb0204ace1627e7434e2ec20",
     "0x91633ae907ee21070d00e7efe4e5ee770095b811",
     "0xf8295d390864ae7be6b0b4bbc24ca35f7bdba241",
@@ -483,6 +482,7 @@
     "0xfce25b664db7f56d47e58c489e510b01db8f542f",
     "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
     "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
+    "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xfe90d44cff5674fcfda7bd18961786f7fe321b74",
     "0x6fcbcf98c75fe0c4241ad7c8dbaf84e8ba7870d4",
     "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
@@ -646,7 +646,6 @@
     72,
     70,
     70,
-    68,
     66,
     64,
     62,
@@ -667,6 +666,7 @@
     48,
     48,
     47,
+    46,
     46,
     45,
     44,
