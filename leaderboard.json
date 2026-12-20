@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T04:12:24.434Z",
-  "generatedAtBlock": 140382866,
-  "latestBlock": 140382866,
+  "generatedAt": "2026-12-20T04:22:08.682Z",
+  "generatedAtBlock": 140384186,
+  "latestBlock": 140384186,
   "stats": {
     "streakers": 182,
-    "checkIns": 1405,
+    "checkIns": 1406,
     "badges": 200,
     "topStreak": 26
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
+      "handle": "jsraaa.ai",
+      "streak": 10,
+      "date": "2026-12-20"
+    },
+    {
       "addr": "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
       "handle": "heineken.ai",
       "streak": 1,
@@ -254,12 +260,6 @@
     {
       "addr": "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
       "handle": "dii72.ai",
-      "streak": 26,
-      "date": "2026-12-20"
-    },
-    {
-      "addr": "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
-      "handle": "apples.ai",
       "streak": 26,
       "date": "2026-12-20"
     }
@@ -468,8 +468,8 @@
     "0xf8295d390864ae7be6b0b4bbc24ca35f7bdba241",
     "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
     "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
-    "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
+    "0xe03c70dc2c1456f30edc7505e25d5a24ebcdcc90",
     "0x5313fd9a277175b681509a486d055dc95d207a6f",
     "0x5560a51444674c4d38952ba5dc751b6e0a5da743",
     "0x048ceb2060aad92249341d789e025564160157fb",
@@ -652,8 +652,8 @@
     62,
     59,
     58,
+    53,
     52,
-    51,
     50,
     50,
     50,
