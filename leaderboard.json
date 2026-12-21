@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T04:22:12.075Z",
-  "generatedAtBlock": 140576100,
-  "latestBlock": 140576100,
+  "generatedAt": "2026-12-21T04:32:10.320Z",
+  "generatedAtBlock": 140577438,
+  "latestBlock": 140577438,
   "stats": {
     "streakers": 182,
     "checkIns": 1428,
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
+      "handle": "jsraaa.ai",
+      "streak": 11,
+      "date": "2026-12-21"
+    },
+    {
       "addr": "0x762aaa2770197f17b1be7028188b40e2fdf09347",
       "handle": "tdpl.ai",
       "streak": 6,
@@ -254,12 +260,6 @@
     {
       "addr": "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
       "handle": "dii72.ai",
-      "streak": 27,
-      "date": "2026-12-21"
-    },
-    {
-      "addr": "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
-      "handle": "apples.ai",
       "streak": 27,
       "date": "2026-12-21"
     }
