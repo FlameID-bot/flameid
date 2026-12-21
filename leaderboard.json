@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T03:32:10.126Z",
-  "generatedAtBlock": 140569437,
-  "latestBlock": 140569437,
+  "generatedAt": "2026-12-21T03:42:17.611Z",
+  "generatedAtBlock": 140570780,
+  "latestBlock": 140570780,
   "stats": {
     "streakers": 182,
-    "checkIns": 1426,
+    "checkIns": 1427,
     "badges": 200,
     "topStreak": 27
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x762aaa2770197f17b1be7028188b40e2fdf09347",
+      "handle": "tdpl.ai",
+      "streak": 6,
+      "date": "2026-12-21"
+    },
+    {
       "addr": "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
       "handle": "niansxx.ai",
       "streak": 27,
@@ -254,12 +260,6 @@
     {
       "addr": "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
       "handle": "apples.ai",
-      "streak": 27,
-      "date": "2026-12-21"
-    },
-    {
-      "addr": "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
-      "handle": "a1361a.ai",
       "streak": 27,
       "date": "2026-12-21"
     }
@@ -627,9 +627,9 @@
     "0x8e39f4aa6e5786819f1c9247b5d233194270929a",
     "0x7a708634559b8d7c7f98388e6a1a6c273d9bca50",
     "0xbf95bb6cf94d7cac51de6c5f14e6fe30d5aa7910",
+    "0x762aaa2770197f17b1be7028188b40e2fdf09347",
     "0x7c31435e13391d793452a5f2ddeafcf01ae885b6",
     "0xcf7370a680d2f7ab4e695bd12e4cefc10b14909c",
-    "0x762aaa2770197f17b1be7028188b40e2fdf09347",
     "0xb07c7796ebfc05b5d3c7c5756f119936c499fa2f"
   ],
   "allSeasonScores": [
@@ -813,7 +813,7 @@
     18,
     17,
     17,
-    15,
+    17,
     14
   ],
   "allReferrerAddrs": [
