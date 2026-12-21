@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T00:42:10.158Z",
-  "generatedAtBlock": 140546773,
-  "latestBlock": 140546773,
+  "generatedAt": "2026-12-21T00:52:09.190Z",
+  "generatedAtBlock": 140548102,
+  "latestBlock": 140548102,
   "stats": {
     "streakers": 182,
-    "checkIns": 1423,
+    "checkIns": 1424,
     "badges": 200,
     "topStreak": 27
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
+      "handle": "heineken.ai",
+      "streak": 2,
+      "date": "2026-12-21"
+    },
+    {
       "addr": "0x028cd3c6ba5b0ab426925b99cfcb96f61365098f",
       "handle": "leethyb.ai",
       "streak": 27,
@@ -256,12 +262,6 @@
       "handle": "eslam1234.ai",
       "streak": 14,
       "date": "2026-12-21"
-    },
-    {
-      "addr": "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
-      "handle": "babies.ai",
-      "streak": 2,
-      "date": "2026-12-21"
     }
   ],
   "allStreakAddrs": [
@@ -282,10 +282,10 @@
     "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
     "0x330ab5ff2cc3f12184cea3d469d71e023774532a",
     "0x762aaa2770197f17b1be7028188b40e2fdf09347",
+    "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
     "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
-    "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0x5ed282d3b488fb54cb0204ace1627e7434e2ec20",
     "0x91633ae907ee21070d00e7efe4e5ee770095b811",
     "0xf8295d390864ae7be6b0b4bbc24ca35f7bdba241",
@@ -483,9 +483,9 @@
     "0x8a8d750491958d8e8326f82ecfab147d532f4ad6",
     "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
+    "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0xfe90d44cff5674fcfda7bd18961786f7fe321b74",
     "0x6fcbcf98c75fe0c4241ad7c8dbaf84e8ba7870d4",
-    "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
     "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
     "0xe30b546eaedd27c51ed3dc7f4129eb5d5030b0cb",
     "0x7cfaa8d55fdc852713c4e5080500582083c4f8e1",
@@ -668,8 +668,8 @@
     47,
     46,
     46,
+    46,
     45,
-    44,
     43,
     42,
     42,
