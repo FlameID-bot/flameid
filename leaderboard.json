@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T02:42:06.924Z",
-  "generatedAtBlock": 140754675,
-  "latestBlock": 140754675,
+  "generatedAt": "2026-12-22T02:52:23.434Z",
+  "generatedAtBlock": 140756015,
+  "latestBlock": 140756015,
   "stats": {
     "streakers": 182,
-    "checkIns": 1447,
+    "checkIns": 1448,
     "badges": 200,
     "topStreak": 28
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
+      "handle": "dicboss.ai",
+      "streak": 2,
+      "date": "2026-12-22"
+    },
+    {
       "addr": "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
       "handle": "niansxx.ai",
       "streak": 28,
@@ -254,12 +260,6 @@
     {
       "addr": "0x4db2c2288812de1992d6bc983d51549d6e91ef76",
       "handle": "minhdien336.ai",
-      "streak": 28,
-      "date": "2026-12-22"
-    },
-    {
-      "addr": "0xd1d668155e1dc1c8a85efc12b228e5360c30b2ae",
-      "handle": "dii72.ai",
       "streak": 28,
       "date": "2026-12-22"
     }
@@ -485,9 +485,9 @@
     "0xeeb4fa5dd62afa7cea034d89fc3de85bc8f782e1",
     "0xfe90d44cff5674fcfda7bd18961786f7fe321b74",
     "0x6fcbcf98c75fe0c4241ad7c8dbaf84e8ba7870d4",
+    "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
     "0x67d16b3e18668ec0239fbd6f97012bb3fa8858d6",
     "0x6164a6f159bed36469b98b25c9f103f91cd989d7",
-    "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
     "0xe30b546eaedd27c51ed3dc7f4129eb5d5030b0cb",
     "0x7cfaa8d55fdc852713c4e5080500582083c4f8e1",
     "0x90a55b663170557b73fafab572a46d7e0230df18",
@@ -669,8 +669,8 @@
     46,
     46,
     45,
+    45,
     44,
-    43,
     43,
     42,
     42,
