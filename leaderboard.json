@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T01:02:29.143Z",
-  "generatedAtBlock": 140741350,
-  "latestBlock": 140741350,
+  "generatedAt": "2026-12-22T01:12:33.451Z",
+  "generatedAtBlock": 140742683,
+  "latestBlock": 140742683,
   "stats": {
     "streakers": 182,
-    "checkIns": 1443,
+    "checkIns": 1444,
     "badges": 200,
     "topStreak": 28
   },
@@ -66,18 +66,18 @@
       "total": 28
     },
     {
-      "addr": "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
-      "handle": "felix27.ai",
+      "addr": "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
+      "handle": "tungzu89.ai",
       "effective": 28,
       "longest": 28,
       "total": 28
     },
     {
-      "addr": "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
-      "handle": "niansxx.ai",
-      "effective": 27,
-      "longest": 27,
-      "total": 27
+      "addr": "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
+      "handle": "felix27.ai",
+      "effective": 28,
+      "longest": 28,
+      "total": 28
     }
   ],
   "seasonTop10": [
@@ -138,18 +138,18 @@
       "total": 28
     },
     {
-      "addr": "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
-      "handle": "felix27.ai",
+      "addr": "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
+      "handle": "tungzu89.ai",
       "score": 76,
       "longest": 28,
       "total": 28
     },
     {
-      "addr": "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
-      "handle": "niansxx.ai",
-      "score": 74,
-      "longest": 27,
-      "total": 27
+      "addr": "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
+      "handle": "felix27.ai",
+      "score": 76,
+      "longest": 28,
+      "total": 28
     }
   ],
   "topReferrers": [
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
+      "handle": "tungzu89.ai",
+      "streak": 28,
+      "date": "2026-12-22"
+    },
+    {
       "addr": "0xae0c68b5059150e3e69cf3e9836c0152c8ee4c2f",
       "handle": "heineken.ai",
       "streak": 3,
@@ -256,12 +262,6 @@
       "handle": "aruljp2211.ai",
       "streak": 27,
       "date": "2026-12-22"
-    },
-    {
-      "addr": "0x67d16b3e18668ec0239fbd6f97012bb3fa8858d6",
-      "handle": "eslam1234.ai",
-      "streak": 15,
-      "date": "2026-12-22"
     }
   ],
   "allStreakAddrs": [
@@ -273,9 +273,9 @@
     "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
     "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
     "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
+    "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
     "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
-    "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
     "0xb030a31e54bb1a91484c328a2165a1cc2cebd3e0",
     "0x67d16b3e18668ec0239fbd6f97012bb3fa8858d6",
@@ -457,9 +457,9 @@
     "0x1e5297f8123fb99e322a312197953f3cdf5d3f4e",
     "0xa49d6b81530fbf7d63c58a563ee94d3562d60dc3",
     "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
+    "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0x88f5d0a9d1a86d8dee087cb8ce490ce5a22ca134",
     "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
-    "0xa20f7876332cb4eed3dd2b8401eca8ade1446b0d",
     "0xccf59445de8633c6ff5e5105c7f560c306514e09",
     "0x5ed282d3b488fb54cb0204ace1627e7434e2ec20",
     "0x91633ae907ee21070d00e7efe4e5ee770095b811",
@@ -642,7 +642,7 @@
     76,
     76,
     76,
-    74,
+    76,
     74,
     74,
     66,
