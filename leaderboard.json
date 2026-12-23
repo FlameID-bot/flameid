@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T04:12:20.127Z",
-  "generatedAtBlock": 140958614,
-  "latestBlock": 140958614,
+  "generatedAt": "2026-12-23T04:22:15.497Z",
+  "generatedAtBlock": 140959938,
+  "latestBlock": 140959938,
   "stats": {
     "streakers": 182,
-    "checkIns": 1464,
+    "checkIns": 1465,
     "badges": 200,
     "topStreak": 29
   },
@@ -204,6 +204,12 @@
   ],
   "recent": [
     {
+      "addr": "0x0f4737bd0f64b2464684290de78d1bfedc969a30",
+      "handle": "jsraaa.ai",
+      "streak": 13,
+      "date": "2026-12-23"
+    },
+    {
       "addr": "0xf1c380acb783e8aca38711961446ed1b3f2fbf72",
       "handle": "dicboss.ai",
       "streak": 3,
@@ -254,12 +260,6 @@
     {
       "addr": "0x25885ceb065f84536284446bf2fd2f8f2c10ca97",
       "handle": "apples.ai",
-      "streak": 29,
-      "date": "2026-12-23"
-    },
-    {
-      "addr": "0x4c67fd636d300e2ceeb21e08d854f0a381a20195",
-      "handle": "a1361a.ai",
       "streak": 29,
       "date": "2026-12-23"
     }
@@ -649,7 +649,7 @@
     65,
     64,
     62,
-    57,
+    59,
     52,
     52,
     51,
