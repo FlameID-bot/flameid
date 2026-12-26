@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T00:52:14.070Z",
-  "generatedAtBlock": 141507655,
-  "latestBlock": 141507655,
+  "generatedAt": "2026-12-26T01:02:25.470Z",
+  "generatedAtBlock": 141508991,
+  "latestBlock": 141508991,
   "stats": {
     "streakers": 182,
-    "checkIns": 1514,
+    "checkIns": 1515,
     "badges": 204,
     "topStreak": 32
   },
@@ -147,7 +147,7 @@
     {
       "addr": "0xc0b5b66f6da15a8a7ebe163be18049aa38c0333c",
       "handle": "niansxx.ai",
-      "score": 81,
+      "score": 82,
       "longest": 31,
       "total": 31
     }
@@ -642,7 +642,7 @@
     82,
     82,
     82,
-    81,
+    82,
     81,
     81,
     70,
